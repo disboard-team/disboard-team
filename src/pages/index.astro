@@ -4,12 +4,15 @@ import SectionTitle from '../components/SectionTitle.astro';
 import PlayerCard from '../components/PlayerCard.astro';
 import WarTable from '../components/WarTable.astro';
 import Teams from '../components/Teams.astro';
+import TeamDashboard from '../components/TeamDashboard.astro';
 import players from '../data/players.json';
 import { getDiscordAvatarUrl } from '../utils/discord.js';
 import wars from '../data/wars.json';
+import { getTeamStats } from '../utils/stats.js';
 
 const staffMembers = players.filter((p) => p.is_staff && !p.player_registry?.out);
-const recentWars = wars.slice(0, 3);
+const recentWars = [...wars].sort((a, b) => b.played_at.localeCompare(a.played_at)).slice(0, 3);
+const teamStats = getTeamStats('disboard', wars);
 ---
 
 <Layout
@@ -30,6 +33,8 @@ const recentWars = wars.slice(0, 3);
           Disboard es un clan y equipo competitivo de Mario Kart 8 Deluxe formado por jugadores que comparten la pasión por la competición, la constante mejora y el juego limpio. Inspirados en la filosofía de No Game No Life, creemos que cada carrera es una oportunidad para aprender, crecer y disfrutar del juego. Aquí no solo buscamos ganar: construimos una comunidad sólida, con compañerismo, respeto y ambición por superarse día a día.
         </p>
       </div>
+
+      <TeamDashboard stats={teamStats} />
 
       <div class="heading">
         <h3>
