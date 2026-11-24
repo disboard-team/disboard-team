@@ -4,6 +4,17 @@
   height: auto;
 }
 
+#wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
 @media only screen and (min-width: 768px) {
   #wrapper {
     position: relative;

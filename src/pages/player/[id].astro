@@ -2,11 +2,14 @@
 import Layout from '../../layouts/Layout.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
 import PlayerStats from '../../components/PlayerStats.astro';
+import PlayerAnalytics from '../../components/PlayerAnalytics.astro';
 import WarTable from '../../components/WarTable.astro';
 import ObfuscatedSwitchFc from '../../components/ObfuscatedSwitchFc.astro';
 import players from '../../data/players.json';
+import teams from '../../data/teams.json';
 import wars from '../../data/wars.json';
 import { getPlayerStats, getPlayerWars } from '../../utils/stats.js';
+import { toWarTableItems } from '../../utils/war-display.js';
 import { getDiscordAvatarUrl } from '../../utils/discord.js';
 
 export function getStaticPaths() {
@@ -19,6 +22,7 @@ export function getStaticPaths() {
 const { player } = Astro.props;
 const stats = getPlayerStats(player.player_id, wars);
 const playerWars = getPlayerWars(player.player_id, wars);
+const playerWarTableItems = toWarTableItems(playerWars, teams);
 ---
 
 <Layout
@@ -28,7 +32,7 @@ const playerWars = getPlayerWars(player.player_id, wars);
 >
   <section class="contents">
     <SectionTitle title={`${player.player_name}'s Profile`} alt="選手たち" />
-    <article>
+    <article class="player-profile-page">
       <div class="detail flex player-container">
         <!-- Player card info -->
         <div class="player-profile">
@@ -72,14 +76,11 @@ const playerWars = getPlayerWars(player.player_id, wars);
           </div>
         </div>
 
-        <!-- Player stats -->
-        <PlayerStats
-          warsPlayed={stats.warsPlayed}
-          avgScore={stats.avgScore}
-          winLossRatio={stats.winLossRatio}
-          mvps={stats.mvps}
-        />
       </div>
+
+      <PlayerStats stats={stats} />
+
+      <PlayerAnalytics stats={stats} />
 
       <!-- Player wars -->
       <div class="player-profile-war-table">
@@ -88,7 +89,7 @@ const playerWars = getPlayerWars(player.player_id, wars);
             <span>Wars recientes</span>
           </h3>
         </div>
-        <WarTable wars={playerWars} />
+        <WarTable wars={playerWarTableItems} />
       </div>
     </article>
   </section>

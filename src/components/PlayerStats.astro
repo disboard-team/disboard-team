@@ -1,59 +1,40 @@
 ---
-interface Props {
-  warsPlayed: number | string;
-  avgScore: string;
-  winLossRatio: string;
-  mvps: number | string;
-}
+const { stats } = Astro.props;
 
-const { warsPlayed, avgScore, winLossRatio, mvps } = Astro.props;
+const metrics = [
+  { label: 'Wars jugadas', value: stats.warsPlayed, icon: 'ri-sword-line' },
+  { label: 'Participación', value: `${stats.attendance.rate}%`, detail: `${stats.attendance.warsPlayed}/${stats.attendance.warsHeld} de ${stats.attendance.teamName || 'su equipo'}`, icon: 'ri-user-follow-line' },
+  { label: 'Victorias', value: `${stats.winRate}%`, detail: `${stats.wins} V · ${stats.losses} D · ${stats.draws} E`, icon: 'ri-trophy-line' },
+  { label: 'Ratio V/D', value: stats.winLossRatio, detail: 'victorias / derrotas', icon: 'ri-scales-3-line' },
+  { label: 'Puntos totales', value: stats.totalScore.toLocaleString('es-ES'), icon: 'ri-bar-chart-box-line' },
+  { label: 'Media por war', value: stats.avgScore, icon: 'ri-pulse-line' },
+  { label: 'Mediana', value: stats.medianScore, detail: 'puntos por war', icon: 'ri-focus-3-line' },
+  { label: 'Mejor puntuación', value: stats.bestScore, detail: `Mínima: ${stats.worstScore}`, icon: 'ri-arrow-up-circle-line' },
+  { label: 'MVPs', value: stats.mvps, detail: `${stats.mvpRate}% de las wars`, icon: 'ri-star-line', highlight: true },
+  { label: 'Top 3 por puntos', value: `${stats.topThreeRate}%`, detail: `${stats.topThreeFinishes} veces`, icon: 'ri-medal-line' },
+  { label: 'Puesto medio', value: stats.averageRank || '—', detail: 'entre participantes', icon: 'ri-list-ordered' },
+  { label: 'Aporte al equipo', value: `${stats.pointContribution}%`, detail: 'puntos individuales / puntos del equipo', icon: 'ri-pie-chart-line' },
+  { label: 'Puntos por carrera', value: stats.avgPointsPerRace || '—', detail: 'media en carreras registradas', icon: 'ri-flag-line' },
+  { label: 'Regularidad', value: `±${stats.scoreStdDev}`, detail: 'desviación típica de puntos', icon: 'ri-equalizer-line' },
+  { label: 'Mejor racha', value: `${stats.streaks.bestWinStreak} victorias`, detail: `Racha de derrotas: ${stats.streaks.bestLossStreak}`, icon: 'ri-fire-line' },
+];
 ---
 
-<div class="player-stats flex f-vertical">
+<section class="player-stats" aria-labelledby="player-stats-title">
   <div class="heading">
-    <h3>
-      <span>Stats</span>
-    </h3>
+    <h2 id="player-stats-title"><span>Resumen estadístico</span></h2>
   </div>
-
-  <div class="player-score flex">
-    <div class="player-score-inner">
-      <div class="stats-item">
-        <div class="stats-icon-wrap">
-          <i class="ri-sword-line stats-icon"></i>
-        </div>
-        <div class="stats-data">
-          <div class="stats-label">Wars jugadas</div>
-          <div class="stats-value">{warsPlayed}</div>
+  <dl class="player-metrics">
+    {metrics.map((metric) => (
+      <div class="metric-card">
+        <span class="metric-icon" aria-hidden="true"><i class={metric.icon}></i></span>
+        <div class="metric-copy">
+          <dt>{metric.label}</dt>
+          <dd class:list={{ 'metric-highlight': metric.highlight }}>{metric.value}</dd>
+          {metric.detail && <span class="metric-detail">{metric.detail}</span>}
         </div>
       </div>
-      <div class="stats-item">
-        <div class="stats-icon-wrap">
-          <i class="ri-heart-pulse-line stats-icon"></i>
-        </div>
-        <div class="stats-data">
-          <div class="stats-label">Media pts.</div>
-          <div class="stats-value">{avgScore}</div>
-        </div>
-      </div>
-      <div class="stats-item">
-        <div class="stats-icon-wrap">
-          <i class="ri-pie-chart-2-line stats-icon"></i>
-        </div>
-        <div class="stats-data">
-          <div class="stats-label">Ratio V/D</div>
-          <div class="stats-value">{winLossRatio}</div>
-        </div>
-      </div>
-      <div class="stats-item">
-        <div class="stats-icon-wrap">
-          <i class="ri-star-line stats-icon"></i>
-        </div>
-        <div class="stats-data">
-          <div class="stats-label">MVPs</div>
-          <div class="stats-value stats-value-highlight">{mvps}</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+    ))}
+  </dl>
+  <p class="metric-method">Solo se cuentan apariciones vinculadas al ID del jugador. Participación = wars jugadas / wars registradas de su equipo más frecuente. Aporte = puntos del jugador / puntos del equipo antes de penalizaciones.</p>
+</section>
