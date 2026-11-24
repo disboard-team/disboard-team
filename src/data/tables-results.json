@@ -1,0 +1,9512 @@
+[
+  {
+    "date": "10 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 79
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 79
+        },
+        {
+          "name": "Roger",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Little",
+          "country": "us",
+          "score": 58
+        }
+      ],
+      "score": 276,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 60
+        },
+        {
+          "name": "Plat",
+          "country": "us",
+          "score": 50
+        },
+        {
+          "name": "CoCo",
+          "country": "us",
+          "score": 43
+        },
+        {
+          "name": "Yoshi",
+          "country": "gb",
+          "score": 39
+        }
+      ],
+      "score": 192,
+      "penalty": 0
+    },
+    "image": "2018-09-10_disboard-horizon.png"
+  },
+  {
+    "date": "14 Sep 2018",
+    "host": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 125
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 104
+        },
+        {
+          "name": "Bokeron",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Unai",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Vizen",
+          "country": "es",
+          "score": 66
+        }
+      ],
+      "score": 525,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 114
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 112
+        },
+        {
+          "name": "Mattex",
+          "country": "it",
+          "score": 67
+        },
+        {
+          "name": "Little",
+          "country": "gb",
+          "score": 66
+        },
+        {
+          "name": "Roger",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Shoelic",
+          "country": "mx",
+          "score": 40
+        }
+      ],
+      "score": 459,
+      "penalty": 0
+    },
+    "image": "2018-09-14_team-rocket-disboard.png"
+  },
+  {
+    "date": "15 Sep 2018",
+    "host": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Barn",
+          "country": "gb",
+          "score": 91
+        },
+        {
+          "name": "Joel",
+          "country": "gb",
+          "score": 83
+        },
+        {
+          "name": "Spec",
+          "country": "us",
+          "score": 76
+        },
+        {
+          "name": "Jerry",
+          "country": "us",
+          "score": 64
+        },
+        {
+          "name": "Mees",
+          "country": "nl",
+          "score": 43
+        }
+      ],
+      "score": 357,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 90
+        },
+        {
+          "name": "Jupex",
+          "country": "es",
+          "score": 85
+        },
+        {
+          "name": "AlexGP2",
+          "country": "es",
+          "score": 71
+        },
+        {
+          "name": "Quake/Yiyo",
+          "country": "cl",
+          "score": 49
+        },
+        {
+          "name": "Cats",
+          "country": "mx",
+          "score": 44
+        }
+      ],
+      "score": 339,
+      "penalty": 0
+    },
+    "image": "2018-09-15_inflow-disboard.png"
+  },
+  {
+    "date": "17 Sep 2018",
+    "host": {
+      "team": "Ink Dragons",
+      "players": [
+        {
+          "name": "HugoXP",
+          "country": "es",
+          "score": 120
+        },
+        {
+          "name": "Drack",
+          "country": "es",
+          "score": 92
+        },
+        {
+          "name": "Neykan",
+          "country": "es",
+          "score": 87
+        },
+        {
+          "name": "Estrellita",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Bluray",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Tarma",
+          "country": "es",
+          "score": 36
+        }
+      ],
+      "score": 487,
+      "penalty": -20
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 113
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 105
+        },
+        {
+          "name": "Jupex",
+          "country": "es",
+          "score": 94
+        },
+        {
+          "name": "Hiskha",
+          "country": "hn",
+          "score": 75
+        },
+        {
+          "name": "Alozy",
+          "country": "es",
+          "score": 57
+        },
+        {
+          "name": "Nicotina",
+          "country": "es",
+          "score": 33
+        }
+      ],
+      "score": 477,
+      "penalty": 0
+    },
+    "image": "2018-09-17_ink-dragons-disboard.png"
+  },
+  {
+    "date": "17 Sep 2018",
+    "host": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 78
+        },
+        {
+          "name": "Saika",
+          "country": "nl",
+          "score": 70
+        },
+        {
+          "name": "Frigid",
+          "country": "us",
+          "score": 62
+        },
+        {
+          "name": "Cherry",
+          "country": "us",
+          "score": 46
+        }
+      ],
+      "score": 256,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        },
+        {
+          "name": "Yiyo",
+          "country": "mx",
+          "score": 71
+        },
+        {
+          "name": "Alozy",
+          "country": "es",
+          "score": 32
+        },
+        {
+          "name": "Rams",
+          "country": "es",
+          "score": 24
+        }
+      ],
+      "score": 212,
+      "penalty": 0
+    },
+    "image": "2018-09-17_horizon-disboard.png"
+  },
+  {
+    "date": "23 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 36
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 33
+        }
+      ],
+      "score": 69,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Atenea Gamers",
+      "players": [
+        {
+          "name": "Xennxo",
+          "country": "es",
+          "score": 34
+        },
+        {
+          "name": "Light",
+          "country": "mx",
+          "score": 29
+        }
+      ],
+      "score": 63,
+      "penalty": 0
+    },
+    "image": "2018-09-23_disboard-atenea-gamers.png"
+  },
+  {
+    "date": "24 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hishka",
+          "country": null,
+          "score": 102
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 92
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 92
+        },
+        {
+          "name": "Pile",
+          "country": null,
+          "score": 65
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 45
+        }
+      ],
+      "score": 396,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Lunar",
+          "country": null,
+          "score": 86
+        },
+        {
+          "name": "Rhys",
+          "country": null,
+          "score": 66
+        },
+        {
+          "name": "Zappg",
+          "country": null,
+          "score": 57
+        },
+        {
+          "name": "Cherry",
+          "country": null,
+          "score": 48
+        },
+        {
+          "name": "Yoshi",
+          "country": null,
+          "score": 42
+        }
+      ],
+      "score": 299,
+      "penalty": 0
+    },
+    "image": "2018-09-24_disboard-horizon.png"
+  },
+  {
+    "date": "24 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 117
+        },
+        {
+          "name": "Pile",
+          "country": null,
+          "score": 98
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 90
+        },
+        {
+          "name": "Damien",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 50
+        }
+      ],
+      "score": 520,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Nintenhype",
+      "players": [
+        {
+          "name": "Tokoro",
+          "country": null,
+          "score": 113
+        },
+        {
+          "name": "Nox",
+          "country": null,
+          "score": 112
+        },
+        {
+          "name": "Miro",
+          "country": null,
+          "score": 73
+        },
+        {
+          "name": "Ethan",
+          "country": null,
+          "score": 73
+        },
+        {
+          "name": "Tasken",
+          "country": null,
+          "score": 50
+        },
+        {
+          "name": "Ever",
+          "country": null,
+          "score": 43
+        }
+      ],
+      "score": 464,
+      "penalty": 0
+    },
+    "image": "2018-09-24_disboard-nintenhype.png"
+  },
+  {
+    "date": "26 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 78
+        },
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Hiskha",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 75
+        },
+        {
+          "name": "Pulga",
+          "country": null,
+          "score": 57
+        }
+      ],
+      "score": 362,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Hiro",
+          "country": null,
+          "score": 95
+        },
+        {
+          "name": "Brantis",
+          "country": null,
+          "score": 68
+        },
+        {
+          "name": "Fran",
+          "country": null,
+          "score": 66
+        },
+        {
+          "name": "Sarko",
+          "country": null,
+          "score": 62
+        },
+        {
+          "name": "Kao",
+          "country": null,
+          "score": 43
+        }
+      ],
+      "score": 334,
+      "penalty": 0
+    },
+    "image": "2018-09-26_disboard-black-wolves.png"
+  },
+  {
+    "date": "26 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Roguee",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 75
+        },
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Alex/Neo",
+          "country": null,
+          "score": 64
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 46
+        }
+      ],
+      "score": 348,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Molepas Galacticas",
+      "players": [
+        {
+          "name": "Ramon",
+          "country": null,
+          "score": 86
+        },
+        {
+          "name": "Jordi",
+          "country": null,
+          "score": 78
+        },
+        {
+          "name": "Alvaro",
+          "country": null,
+          "score": 73
+        },
+        {
+          "name": "Brian",
+          "country": null,
+          "score": 57
+        },
+        {
+          "name": "Ernesto",
+          "country": null,
+          "score": 54
+        }
+      ],
+      "score": 348,
+      "penalty": 0
+    },
+    "image": "2018-09-26_disboard-molepas-galacticas.png"
+  },
+  {
+    "date": "27 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 73
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 54
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 41
+        }
+      ],
+      "score": 168,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Mandarina de Schrodinger",
+      "players": [
+        {
+          "name": "Nix",
+          "country": null,
+          "score": 34
+        },
+        {
+          "name": "k",
+          "country": null,
+          "score": 34
+        },
+        {
+          "name": "Carlos",
+          "country": null,
+          "score": 28
+        }
+      ],
+      "score": 96,
+      "penalty": 0
+    },
+    "image": "2018-09-27_disboard-mandarina-de-schrodinger.png"
+  },
+  {
+    "date": "28 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Seergio",
+          "country": null,
+          "score": 101
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 99
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 90
+        },
+        {
+          "name": "Neo",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 69
+        },
+        {
+          "name": "Kelin",
+          "country": null,
+          "score": 61
+        }
+      ],
+      "score": 494,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Princess Monarchy",
+      "players": [
+        {
+          "name": "Gazon",
+          "country": null,
+          "score": 127
+        },
+        {
+          "name": "Rainbow",
+          "country": null,
+          "score": 94
+        },
+        {
+          "name": "Qza",
+          "country": null,
+          "score": 81
+        },
+        {
+          "name": "Suzuru",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Narky",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Ponce",
+          "country": null,
+          "score": 40
+        }
+      ],
+      "score": 490,
+      "penalty": 0
+    },
+    "image": "2018-09-28_disboard-princess-monarchy.png"
+  },
+  {
+    "date": "28 Sep 2018",
+    "host": {
+      "team": "Disboard (GG disfrazado)",
+      "players": [
+        {
+          "name": "Juls",
+          "country": null,
+          "score": 104
+        },
+        {
+          "name": "Roguee",
+          "country": null,
+          "score": 96
+        },
+        {
+          "name": "Nico",
+          "country": null,
+          "score": 88
+        },
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 84
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 67
+        }
+      ],
+      "score": 439,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Atenea Gamers",
+      "players": [
+        {
+          "name": "Seergio",
+          "country": null,
+          "score": 72
+        },
+        {
+          "name": "Alpha",
+          "country": null,
+          "score": 57
+        },
+        {
+          "name": "Ampax",
+          "country": null,
+          "score": 51
+        },
+        {
+          "name": "RafaD",
+          "country": null,
+          "score": 40
+        },
+        {
+          "name": "Migthy",
+          "country": null,
+          "score": 37
+        }
+      ],
+      "score": 257,
+      "penalty": 0
+    },
+    "image": "2018-09-28_disboard-gg-disfrazado-atenea-gamers.png"
+  },
+  {
+    "date": "29 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Pile",
+          "country": null,
+          "score": 108
+        },
+        {
+          "name": "Babou",
+          "country": null,
+          "score": 93
+        },
+        {
+          "name": "Nox",
+          "country": null,
+          "score": 86
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 85
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 80
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 75
+        }
+      ],
+      "score": 527,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Princess Monarchy",
+      "players": [
+        {
+          "name": "Ara",
+          "country": null,
+          "score": 97
+        },
+        {
+          "name": "Rainbow",
+          "country": null,
+          "score": 93
+        },
+        {
+          "name": "Clem",
+          "country": null,
+          "score": 91
+        },
+        {
+          "name": "Wolfy",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Narky",
+          "country": null,
+          "score": 60
+        },
+        {
+          "name": "Moond",
+          "country": null,
+          "score": 27
+        }
+      ],
+      "score": 457,
+      "penalty": 0
+    },
+    "image": "2018-09-29_disboard-princess-monarchy.png"
+  },
+  {
+    "date": "29 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 112
+        },
+        {
+          "name": "Damian",
+          "country": null,
+          "score": 97
+        },
+        {
+          "name": "Little/Caizer",
+          "country": null,
+          "score": 85
+        },
+        {
+          "name": "Nox/Pile",
+          "country": null,
+          "score": 78
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 75
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 63
+        }
+      ],
+      "score": 510,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Y.Fish",
+          "country": null,
+          "score": 100
+        },
+        {
+          "name": "Rhys",
+          "country": null,
+          "score": 94
+        },
+        {
+          "name": "Zappg",
+          "country": null,
+          "score": 86
+        },
+        {
+          "name": "Saika",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Coco",
+          "country": null,
+          "score": 69
+        },
+        {
+          "name": "Cherry",
+          "country": null,
+          "score": 51
+        }
+      ],
+      "score": 474,
+      "penalty": 0
+    },
+    "image": "2018-09-29_disboard-horizon.png"
+  },
+  {
+    "date": "29 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Nico",
+          "country": null,
+          "score": 109
+        },
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 96
+        },
+        {
+          "name": "Pile",
+          "country": null,
+          "score": 92
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 82
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 72
+        },
+        {
+          "name": "Kelin",
+          "country": null,
+          "score": 65
+        }
+      ],
+      "score": 516,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Bokeron",
+          "country": null,
+          "score": 106
+        },
+        {
+          "name": "Kp2",
+          "country": null,
+          "score": 98
+        },
+        {
+          "name": "Manup10",
+          "country": null,
+          "score": 77
+        },
+        {
+          "name": "James",
+          "country": null,
+          "score": 68
+        },
+        {
+          "name": "Sergish",
+          "country": null,
+          "score": 67
+        },
+        {
+          "name": "Bermus",
+          "country": null,
+          "score": 52
+        }
+      ],
+      "score": 468,
+      "penalty": 0
+    },
+    "image": "2018-09-29_disboard-team-rocket.png"
+  },
+  {
+    "date": "30 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": null,
+          "score": 100
+        },
+        {
+          "name": "Damian",
+          "country": null,
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 66
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 60
+        },
+        {
+          "name": "Pile",
+          "country": null,
+          "score": 44
+        }
+      ],
+      "score": 351,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Ink Dragons",
+      "players": [
+        {
+          "name": "Neykan",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Wemex",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Drack",
+          "country": null,
+          "score": 70
+        },
+        {
+          "name": "Nico",
+          "country": null,
+          "score": 69
+        },
+        {
+          "name": "Pol",
+          "country": null,
+          "score": 54
+        }
+      ],
+      "score": 345,
+      "penalty": 0
+    },
+    "image": "2018-09-30_disboard-ink-dragons.png"
+  },
+  {
+    "date": "30 Sep 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 84
+        },
+        {
+          "name": "Roguee",
+          "country": null,
+          "score": 77
+        },
+        {
+          "name": "J.S",
+          "country": null,
+          "score": 61
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 60
+        }
+      ],
+      "score": 371,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Danipro",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Ebart",
+          "country": null,
+          "score": 63
+        },
+        {
+          "name": "Poru",
+          "country": null,
+          "score": 62
+        },
+        {
+          "name": "Sarko",
+          "country": null,
+          "score": 56
+        },
+        {
+          "name": "Dr4gux",
+          "country": null,
+          "score": 55
+        }
+      ],
+      "score": 325,
+      "penalty": 0
+    },
+    "image": "2018-09-30_disboard-black-wolves.png"
+  },
+  {
+    "date": "1 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": null,
+          "score": 119
+        },
+        {
+          "name": "Kelin",
+          "country": null,
+          "score": 103
+        },
+        {
+          "name": "Caizer",
+          "country": null,
+          "score": 89
+        },
+        {
+          "name": "Damian",
+          "country": null,
+          "score": 81
+        },
+        {
+          "name": "Alex",
+          "country": null,
+          "score": 74
+        },
+        {
+          "name": "Iceman",
+          "country": null,
+          "score": 60
+        }
+      ],
+      "score": 526,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Sergish",
+          "country": null,
+          "score": 88
+        },
+        {
+          "name": "Manster",
+          "country": null,
+          "score": 88
+        },
+        {
+          "name": "Kenshi",
+          "country": null,
+          "score": 83
+        },
+        {
+          "name": "Bermus",
+          "country": null,
+          "score": 70
+        },
+        {
+          "name": "Banyo",
+          "country": null,
+          "score": 66
+        },
+        {
+          "name": "Meraky",
+          "country": null,
+          "score": 63
+        }
+      ],
+      "score": 458,
+      "penalty": 0
+    },
+    "image": "2018-10-01_disboard-team-rocket.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 113
+        },
+        {
+          "name": "Yiyo",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Rogue",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 73
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 55
+        }
+      ],
+      "score": 512,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Wii Elite Clan",
+      "players": [
+        {
+          "name": "Dunno",
+          "country": "de",
+          "score": 111
+        },
+        {
+          "name": "Alex",
+          "country": "de",
+          "score": 105
+        },
+        {
+          "name": "Jin",
+          "country": "at",
+          "score": 85
+        },
+        {
+          "name": "Yoshi",
+          "country": "de",
+          "score": 85
+        },
+        {
+          "name": "Kek",
+          "country": "de",
+          "score": 45
+        },
+        {
+          "name": "Monti",
+          "country": "de",
+          "score": 41
+        }
+      ],
+      "score": 472,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-wii-elite-clan.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 113
+        },
+        {
+          "name": "Yiyo",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Rogue",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 73
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 55
+        }
+      ],
+      "score": 512,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Wii Elite Clan",
+      "players": [
+        {
+          "name": "Dunno",
+          "country": "de",
+          "score": 111
+        },
+        {
+          "name": "Alex",
+          "country": "de",
+          "score": 105
+        },
+        {
+          "name": "Jin",
+          "country": "at",
+          "score": 85
+        },
+        {
+          "name": "Yoshi",
+          "country": "de",
+          "score": 85
+        },
+        {
+          "name": "Kek",
+          "country": "de",
+          "score": 45
+        },
+        {
+          "name": "Monti",
+          "country": "de",
+          "score": 41
+        }
+      ],
+      "score": 472,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-wii-elite-clan-2.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 80
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 56
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 51
+        }
+      ],
+      "score": 263,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Zappag",
+          "country": "de",
+          "score": 66
+        },
+        {
+          "name": "TSM8",
+          "country": "fr",
+          "score": 49
+        },
+        {
+          "name": "Connive",
+          "country": "us",
+          "score": 48
+        },
+        {
+          "name": "Coco",
+          "country": "us",
+          "score": 42
+        }
+      ],
+      "score": 205,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-horizon.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 80
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 56
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 51
+        }
+      ],
+      "score": 263,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Zappag",
+          "country": "de",
+          "score": 66
+        },
+        {
+          "name": "TSM8",
+          "country": "fr",
+          "score": 49
+        },
+        {
+          "name": "Connive",
+          "country": "us",
+          "score": 48
+        },
+        {
+          "name": "Coco",
+          "country": "us",
+          "score": 42
+        }
+      ],
+      "score": 205,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-horizon-2.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 106
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 101
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 84
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 83
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 71
+        }
+      ],
+      "score": 526,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Mandarina de Schrodinger",
+      "players": [
+        {
+          "name": "Vikler",
+          "country": "es",
+          "score": 113
+        },
+        {
+          "name": "Puncho",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "M$",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Guito",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Gilda",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Goku",
+          "country": "es",
+          "score": 49
+        }
+      ],
+      "score": 458,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-mandarina-de-schrodinger.png"
+  },
+  {
+    "date": "3 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 106
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 101
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 84
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 83
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 71
+        }
+      ],
+      "score": 526,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Mandarina de Schrodinger",
+      "players": [
+        {
+          "name": "Vikler",
+          "country": "es",
+          "score": 113
+        },
+        {
+          "name": "Puncho",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "M$",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Guito",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Gilda",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Goku",
+          "country": "es",
+          "score": 49
+        }
+      ],
+      "score": 458,
+      "penalty": 0
+    },
+    "image": "2018-10-03_disboard-mandarina-de-schrodinger-2.png"
+  },
+  {
+    "date": "4 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 137
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 96
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 95
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 87
+        },
+        {
+          "name": "Escudito",
+          "country": "ar",
+          "score": 87
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 53
+        }
+      ],
+      "score": 555,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "LaLaLag",
+      "players": [
+        {
+          "name": "Troita",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Welcius",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Laia",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Chante",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Luisimo",
+          "country": "es",
+          "score": 64
+        },
+        {
+          "name": "Missmiau",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 429,
+      "penalty": 0
+    },
+    "image": "2018-10-04_disboard-lalalag.png"
+  },
+  {
+    "date": "4 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 137
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 96
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 95
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 87
+        },
+        {
+          "name": "Escudito",
+          "country": "ar",
+          "score": 87
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 53
+        }
+      ],
+      "score": 555,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "LaLaLag",
+      "players": [
+        {
+          "name": "Troita",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Welcius",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Laia",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Chante",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Luisimo",
+          "country": "es",
+          "score": 64
+        },
+        {
+          "name": "Missmiau",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 429,
+      "penalty": 0
+    },
+    "image": "2018-10-04_disboard-lalalag-2.png"
+  },
+  {
+    "date": "6 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 108
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 101
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 99
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 97
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 92
+        },
+        {
+          "name": "Little",
+          "country": "es",
+          "score": 78
+        }
+      ],
+      "score": 575,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Uni",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Bokeron",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 54
+        }
+      ],
+      "score": 409,
+      "penalty": 0
+    },
+    "image": "2018-10-06_disboard-team-rocket.png"
+  },
+  {
+    "date": "6 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 108
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 101
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 99
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 97
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 92
+        },
+        {
+          "name": "Little",
+          "country": "es",
+          "score": 78
+        }
+      ],
+      "score": 575,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Uni",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Bokeron",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 54
+        }
+      ],
+      "score": 409,
+      "penalty": 0
+    },
+    "image": "2018-10-06_disboard-team-rocket-2.png"
+  },
+  {
+    "date": "8 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Kelin2",
+          "country": "es",
+          "score": 104
+        },
+        {
+          "name": "Kelin6",
+          "country": "cl",
+          "score": 97
+        },
+        {
+          "name": "Kelin4",
+          "country": "co",
+          "score": 95
+        },
+        {
+          "name": "Kelin3",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Kelin5",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Kelin1",
+          "country": "hn",
+          "score": 56
+        }
+      ],
+      "score": 496,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Sarko",
+          "country": "es",
+          "score": 114
+        },
+        {
+          "name": "Sarkopro",
+          "country": "es",
+          "score": 102
+        },
+        {
+          "name": "Sarko",
+          "country": "es",
+          "score": 99
+        },
+        {
+          "name": "Sarkios",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Poru/Sarked",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Sarko",
+          "country": "es",
+          "score": 52
+        }
+      ],
+      "score": 488,
+      "penalty": 0
+    },
+    "image": "2018-10-08_disboard-black-wolves.png"
+  },
+  {
+    "date": "8 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 118
+        },
+        {
+          "name": "Neykan",
+          "country": "es",
+          "score": 111
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 85
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 78
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 70
+        }
+      ],
+      "score": 547,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Mandarina de Schrodinger",
+      "players": [
+        {
+          "name": "Paul G",
+          "country": "es",
+          "score": 107
+        },
+        {
+          "name": "Polbiño",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Suo",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Luchi",
+          "country": "es",
+          "score": 69
+        },
+        {
+          "name": "Gilda",
+          "country": "es",
+          "score": 55
+        },
+        {
+          "name": "Raul509",
+          "country": "es",
+          "score": 33
+        }
+      ],
+      "score": 437,
+      "penalty": 0
+    },
+    "image": "2018-10-08_disboard-mandarina-de-schrodinger.png"
+  },
+  {
+    "date": "13 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 106
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 85
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 67
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 62
+        },
+        {
+          "name": "Little",
+          "country": "es",
+          "score": 57
+        }
+      ],
+      "score": 377,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Nintenhype",
+      "players": [
+        {
+          "name": "Nox",
+          "country": "es",
+          "score": 85
+        },
+        {
+          "name": "Tasken",
+          "country": "es",
+          "score": 66
+        },
+        {
+          "name": "Tokoro",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Ethan",
+          "country": "es",
+          "score": 59
+        },
+        {
+          "name": "Miro",
+          "country": "es",
+          "score": 44
+        }
+      ],
+      "score": 319,
+      "penalty": 0
+    },
+    "image": "2018-10-13_disboard-nintenhype.png"
+  },
+  {
+    "date": "14 Oct 2018",
+    "host": {
+      "team": "Road Gods",
+      "players": [
+        {
+          "name": "Wake",
+          "country": "es",
+          "score": 96
+        },
+        {
+          "name": "Riichii",
+          "country": "es",
+          "score": 92
+        },
+        {
+          "name": "Adri",
+          "country": "es",
+          "score": 85
+        },
+        {
+          "name": "Marki",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Cor",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Ivanbik",
+          "country": "es",
+          "score": 71
+        }
+      ],
+      "score": 495,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 117
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 92
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 81
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 58
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 54
+        }
+      ],
+      "score": 489,
+      "penalty": 0
+    },
+    "image": "2018-10-14_road-gods-disboard.png"
+  },
+  {
+    "date": "15 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 86
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 77
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 51
+        }
+      ],
+      "score": 382,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 97
+        },
+        {
+          "name": "ViZen",
+          "country": "es",
+          "score": 64
+        },
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Sergish",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 37
+        }
+      ],
+      "score": 314,
+      "penalty": 0
+    },
+    "image": "2018-10-15_disboard-team-rocket.png"
+  },
+  {
+    "date": "17 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 117
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 97
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 95
+        },
+        {
+          "name": "Zack",
+          "country": "ar",
+          "score": 92
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 74
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 65
+        }
+      ],
+      "score": 540,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 106
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Euqirne",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Sergish",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "ViZen",
+          "country": "es",
+          "score": 52
+        }
+      ],
+      "score": 444,
+      "penalty": 0
+    },
+    "image": "2018-10-17_disboard-team-rocket.png"
+  },
+  {
+    "date": "18 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Rage",
+          "country": "es",
+          "score": 61
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 46
+        }
+      ],
+      "score": 250,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Weave",
+          "country": "us",
+          "score": 68
+        },
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 67
+        },
+        {
+          "name": "TSM8",
+          "country": "fr",
+          "score": 49
+        },
+        {
+          "name": "Coco",
+          "country": "us",
+          "score": 34
+        }
+      ],
+      "score": 218,
+      "penalty": 0
+    },
+    "image": "2018-10-18_disboard-horizon.png"
+  },
+  {
+    "date": "18 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 79
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 70
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 68
+        }
+      ],
+      "score": 378,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Atenea Gamers",
+      "players": [
+        {
+          "name": "Diego",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Star",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Kinopio",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "Tren",
+          "country": "es",
+          "score": 61
+        },
+        {
+          "name": "Xennxo",
+          "country": "us",
+          "score": 48
+        }
+      ],
+      "score": 318,
+      "penalty": 0
+    },
+    "image": "2018-10-18_disboard-atenea-gamers.png"
+  },
+  {
+    "date": "18 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 79
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 70
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 68
+        }
+      ],
+      "score": 378,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Atenea Gamers",
+      "players": [
+        {
+          "name": "Diego",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Star",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Kinopio",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "Tren",
+          "country": "es",
+          "score": 61
+        },
+        {
+          "name": "Xennxo",
+          "country": "us",
+          "score": 48
+        }
+      ],
+      "score": 318,
+      "penalty": 0
+    },
+    "image": "2018-10-18_disboard-atenea-gamers-2.png"
+  },
+  {
+    "date": "19 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 110
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 75
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 58
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 55
+        }
+      ],
+      "score": 375,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Spec",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Marsh",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Aidan/Joel",
+          "country": "gb",
+          "score": 62
+        },
+        {
+          "name": "Barn",
+          "country": "gb",
+          "score": 59
+        },
+        {
+          "name": "AlexGp2",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 321,
+      "penalty": 0
+    },
+    "image": "2018-10-19_disboard-inflow.png"
+  },
+  {
+    "date": "19 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 110
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 75
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 58
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 55
+        }
+      ],
+      "score": 375,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Spec",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Marsh",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Aidan/Joel",
+          "country": "gb",
+          "score": 62
+        },
+        {
+          "name": "Barn",
+          "country": "gb",
+          "score": 59
+        },
+        {
+          "name": "AlexGp2",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 321,
+      "penalty": 0
+    },
+    "image": "2018-10-19_disboard-inflow-2.png"
+  },
+  {
+    "date": "19 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Carrito1",
+          "country": "es",
+          "score": 125
+        },
+        {
+          "name": "Carrito2",
+          "country": "mx",
+          "score": 113
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 86
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 66
+        },
+        {
+          "name": "Little",
+          "country": "us",
+          "score": 66
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 56
+        }
+      ],
+      "score": 512,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Final Emblem",
+      "players": [
+        {
+          "name": "SSRose",
+          "country": "es",
+          "score": 112
+        },
+        {
+          "name": "JonyTgn",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Manuel",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Sergio",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Moy",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Lipe",
+          "country": "es",
+          "score": 59
+        }
+      ],
+      "score": 472,
+      "penalty": 0
+    },
+    "image": "2018-10-19_disboard-final-emblem.png"
+  },
+  {
+    "date": "19 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Carrito1",
+          "country": "es",
+          "score": 125
+        },
+        {
+          "name": "Carrito2",
+          "country": "mx",
+          "score": 113
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 86
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 66
+        },
+        {
+          "name": "Little",
+          "country": "us",
+          "score": 66
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 56
+        }
+      ],
+      "score": 512,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Final Emblem",
+      "players": [
+        {
+          "name": "SSRose",
+          "country": "es",
+          "score": 112
+        },
+        {
+          "name": "JonyTgn",
+          "country": "es",
+          "score": 89
+        },
+        {
+          "name": "Manuel",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Sergio",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Moy",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Lipe",
+          "country": "es",
+          "score": 59
+        }
+      ],
+      "score": 472,
+      "penalty": 0
+    },
+    "image": "2018-10-19_disboard-final-emblem-2.png"
+  },
+  {
+    "date": "20 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 114
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 102
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 95
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 82
+        },
+        {
+          "name": "Kelin/Little",
+          "country": "us",
+          "score": 79
+        }
+      ],
+      "score": 557,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Genesis",
+      "players": [
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 98
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 75
+        },
+        {
+          "name": "B",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Draco",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Axel",
+          "country": "ar",
+          "score": 49
+        }
+      ],
+      "score": 427,
+      "penalty": 0
+    },
+    "image": "2018-10-20_disboard-genesis.png"
+  },
+  {
+    "date": "21 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 132
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 103
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 100
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 89
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 68
+        }
+      ],
+      "score": 580,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Noob Reborn",
+      "players": [
+        {
+          "name": "Maiobt",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Eli",
+          "country": "cl",
+          "score": 67
+        },
+        {
+          "name": "Kuroba",
+          "country": "cl",
+          "score": 66
+        },
+        {
+          "name": "Aegis",
+          "country": "mx",
+          "score": 63
+        },
+        {
+          "name": "Jotabe",
+          "country": "cl",
+          "score": 60
+        },
+        {
+          "name": "Elian",
+          "country": "us",
+          "score": 51
+        }
+      ],
+      "score": 404,
+      "penalty": 0
+    },
+    "image": "2018-10-21_disboard-noob-reborn.png"
+  },
+  {
+    "date": "22 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 129
+        },
+        {
+          "name": "Neykan",
+          "country": "es",
+          "score": 107
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 101
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 90
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 40
+        }
+      ],
+      "score": 534,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Sparta",
+      "players": [
+        {
+          "name": "Aure",
+          "country": "fr",
+          "score": 105
+        },
+        {
+          "name": "Wolfy",
+          "country": "fr",
+          "score": 94
+        },
+        {
+          "name": "Quan4sho",
+          "country": "us",
+          "score": 71
+        },
+        {
+          "name": "Bueno",
+          "country": "fr",
+          "score": 65
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 60
+        },
+        {
+          "name": "Mel",
+          "country": "fr",
+          "score": 55
+        }
+      ],
+      "score": 450,
+      "penalty": 0
+    },
+    "image": "2018-10-22_disboard-sparta.png"
+  },
+  {
+    "date": "22 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 81
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 75
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 68
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 44
+        }
+      ],
+      "score": 268,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Fruit Karts",
+      "players": [
+        {
+          "name": "Areway",
+          "country": "es",
+          "score": 58
+        },
+        {
+          "name": "Kinopio",
+          "country": "us",
+          "score": 52
+        },
+        {
+          "name": "Ariel",
+          "country": "us",
+          "score": 49
+        },
+        {
+          "name": "Cappy/Pile",
+          "country": "ar",
+          "score": 41
+        }
+      ],
+      "score": 200,
+      "penalty": 0
+    },
+    "image": "2018-10-22_disboard-fruit-karts.png"
+  },
+  {
+    "date": "24 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "hn",
+          "score": 110
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 101
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 92
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 69
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 69
+        }
+      ],
+      "score": 523,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "MagiKart Community",
+      "players": [
+        {
+          "name": "Babou",
+          "country": "co",
+          "score": 96
+        },
+        {
+          "name": "LS",
+          "country": "fr",
+          "score": 95
+        },
+        {
+          "name": "Triti",
+          "country": "fr",
+          "score": 76
+        },
+        {
+          "name": "Arret",
+          "country": "fr",
+          "score": 76
+        },
+        {
+          "name": "JB",
+          "country": "fr",
+          "score": 67
+        },
+        {
+          "name": "(Japo)",
+          "country": "fr",
+          "score": 51
+        }
+      ],
+      "score": 461,
+      "penalty": 0
+    },
+    "image": "2018-10-24_disboard-magikart-community.png"
+  },
+  {
+    "date": "24 Oct 2018",
+    "host": {
+      "team": "Rainbow",
+      "players": [
+        {
+          "name": "(Japo)",
+          "country": "de",
+          "score": 110
+        },
+        {
+          "name": "Yoshi",
+          "country": "de",
+          "score": 79
+        },
+        {
+          "name": "Alex",
+          "country": "de",
+          "score": 65
+        },
+        {
+          "name": "Cstan",
+          "country": "de",
+          "score": 58
+        },
+        {
+          "name": "Frax",
+          "country": "de",
+          "score": 58
+        }
+      ],
+      "score": 370,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Loquilla",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 67
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 50
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 50
+        }
+      ],
+      "score": 326,
+      "penalty": 0
+    },
+    "image": "2018-10-24_rainbow-disboard.png"
+  },
+  {
+    "date": "25 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 120
+        },
+        {
+          "name": "Juls",
+          "country": "it",
+          "score": 109
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 93
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 91
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Lapis/Pile",
+          "country": "us",
+          "score": 53
+        }
+      ],
+      "score": 545,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Uni",
+          "country": "es",
+          "score": 100
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 93
+        },
+        {
+          "name": "Muffin",
+          "country": "mx",
+          "score": 69
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 64
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 61
+        },
+        {
+          "name": "Vizen",
+          "country": "es",
+          "score": 52
+        }
+      ],
+      "score": 439,
+      "penalty": 0
+    },
+    "image": "2018-10-25_disboard-team-rocket.png"
+  },
+  {
+    "date": "27 Oct 2018",
+    "host": {
+      "team": "Ink Dragons",
+      "players": [
+        {
+          "name": "España",
+          "country": "es",
+          "score": 126
+        },
+        {
+          "name": "HugoXP",
+          "country": "es",
+          "score": 109
+        },
+        {
+          "name": "Miguel",
+          "country": "es",
+          "score": 108
+        },
+        {
+          "name": "Tfue",
+          "country": "es",
+          "score": 61
+        },
+        {
+          "name": "Rafa",
+          "country": "es",
+          "score": 59
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 55
+        }
+      ],
+      "score": 518,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 104
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 88
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 79
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 55
+        }
+      ],
+      "score": 466,
+      "penalty": 0
+    },
+    "image": "2018-10-27_ink-dragons-disboard.png"
+  },
+  {
+    "date": "27 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Sergio/Yiyo",
+          "country": "mx",
+          "score": 124
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 105
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 102
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 101
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 82
+        },
+        {
+          "name": "Ice",
+          "country": "es",
+          "score": 67
+        }
+      ],
+      "score": 581,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Babou",
+          "country": "co",
+          "score": 92
+        },
+        {
+          "name": "Unai",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Shiram",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Vizen",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 47
+        }
+      ],
+      "score": 403,
+      "penalty": 0
+    },
+    "image": "2018-10-27_disboard-team-rocket.png"
+  },
+  {
+    "date": "28 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 103
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 97
+        },
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 87
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 82
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 46
+        }
+      ],
+      "score": 497,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Sparta",
+      "players": [
+        {
+          "name": "Aure",
+          "country": "fr",
+          "score": 99
+        },
+        {
+          "name": "JaVinci",
+          "country": "es",
+          "score": 98
+        },
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 93
+        },
+        {
+          "name": "Quan4sho",
+          "country": "us",
+          "score": 89
+        },
+        {
+          "name": "Mel",
+          "country": "fr",
+          "score": 76
+        },
+        {
+          "name": "Sodom",
+          "country": "fr",
+          "score": 32
+        }
+      ],
+      "score": 487,
+      "penalty": 0
+    },
+    "image": "2018-10-28_disboard-sparta.png"
+  },
+  {
+    "date": "28 Oct 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 116
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 108
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 96
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 65
+        },
+        {
+          "name": "Hiskha",
+          "country": "ar",
+          "score": 61
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 58
+        }
+      ],
+      "score": 504,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Barn",
+          "country": "gb",
+          "score": 105
+        },
+        {
+          "name": "Jordie",
+          "country": "gb",
+          "score": 99
+        },
+        {
+          "name": "Ninja",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Beter",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Lois",
+          "country": "gb",
+          "score": 70
+        },
+        {
+          "name": "Queso",
+          "country": "us",
+          "score": 58
+        }
+      ],
+      "score": 480,
+      "penalty": 0
+    },
+    "image": "2018-10-28_disboard-inflow.png"
+  },
+  {
+    "date": "29 Oct 2018",
+    "host": {
+      "team": "Princess Monarchy",
+      "players": [
+        {
+          "name": "Fufu",
+          "country": "fr",
+          "score": 133
+        },
+        {
+          "name": "Narky",
+          "country": "fr",
+          "score": 91
+        },
+        {
+          "name": "Clem",
+          "country": "fr",
+          "score": 88
+        },
+        {
+          "name": "Fyfe",
+          "country": "fr",
+          "score": 75
+        },
+        {
+          "name": "Suzuru",
+          "country": "fr",
+          "score": 60
+        },
+        {
+          "name": "Qza",
+          "country": "fr",
+          "score": 57
+        }
+      ],
+      "score": 504,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "es",
+          "score": 92
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 89
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 83
+        },
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 82
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 80
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 54
+        }
+      ],
+      "score": 480,
+      "penalty": 0
+    },
+    "image": "2018-10-29_princess-monarchy-disboard.png"
+  },
+  {
+    "date": "31 Oct 2018",
+    "host": {
+      "team": "Immortal Prophecy",
+      "players": [
+        {
+          "name": "ip",
+          "country": "us",
+          "score": 131
+        },
+        {
+          "name": "BlackD",
+          "country": "de",
+          "score": 108
+        },
+        {
+          "name": "Jez",
+          "country": "gb",
+          "score": 86
+        },
+        {
+          "name": "Pure",
+          "country": "us",
+          "score": 71
+        },
+        {
+          "name": "(Estrellita)",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Spun",
+          "country": "us",
+          "score": 66
+        }
+      ],
+      "score": 529,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 94
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 85
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 84
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 79
+        },
+        {
+          "name": "Little",
+          "country": "us",
+          "score": 63
+        },
+        {
+          "name": "Popuko",
+          "country": "us",
+          "score": 50
+        }
+      ],
+      "score": 455,
+      "penalty": 0
+    },
+    "image": "2018-10-31_immortal-prophecy-disboard.png"
+  },
+  {
+    "date": "1 Nov 2018",
+    "host": {
+      "team": "Rainbow",
+      "players": [
+        {
+          "name": "333",
+          "country": "de",
+          "score": 109
+        },
+        {
+          "name": "Towlie",
+          "country": "de",
+          "score": 99
+        },
+        {
+          "name": "Frax",
+          "country": "de",
+          "score": 95
+        },
+        {
+          "name": "Yoshi",
+          "country": "de",
+          "score": 91
+        },
+        {
+          "name": "Skrv",
+          "country": "de",
+          "score": 68
+        },
+        {
+          "name": "Cstan",
+          "country": "de",
+          "score": 60
+        }
+      ],
+      "score": 522,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 111
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 86
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 83
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 69
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 69
+        },
+        {
+          "name": "Eletrn2",
+          "country": "us",
+          "score": 44
+        }
+      ],
+      "score": 462,
+      "penalty": 0
+    },
+    "image": "2018-11-01_rainbow-disboard.png"
+  },
+  {
+    "date": "1 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 118
+        },
+        {
+          "name": "Juls",
+          "country": "it",
+          "score": 85
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 82
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 74
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 70
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 63
+        }
+      ],
+      "score": 492,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Zunder Karts",
+      "players": [
+        {
+          "name": "Spyke",
+          "country": "es",
+          "score": 121
+        },
+        {
+          "name": "Miguel",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Javiwii",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Karlitos",
+          "country": "es",
+          "score": 71
+        },
+        {
+          "name": "Joselcp",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "AntoRed",
+          "country": "es",
+          "score": 62
+        }
+      ],
+      "score": 492,
+      "penalty": 0
+    },
+    "image": "2018-11-01_disboard-zunder-karts.png"
+  },
+  {
+    "date": "3 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 111
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 105
+        },
+        {
+          "name": "Hiskha",
+          "country": "hn",
+          "score": 104
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 86
+        },
+        {
+          "name": "Damian",
+          "country": "ca",
+          "score": 85
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 84
+        }
+      ],
+      "score": 575,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Genesis",
+      "players": [
+        {
+          "name": "Engel",
+          "country": "cl",
+          "score": 85
+        },
+        {
+          "name": "Eliam",
+          "country": "cl",
+          "score": 84
+        },
+        {
+          "name": "Roguee",
+          "country": "mx",
+          "score": 79
+        },
+        {
+          "name": "Mint",
+          "country": "mx",
+          "score": 62
+        },
+        {
+          "name": "Estrellita",
+          "country": "es",
+          "score": 55
+        },
+        {
+          "name": "Matus",
+          "country": "cl",
+          "score": 44
+        }
+      ],
+      "score": 409,
+      "penalty": 0
+    },
+    "image": "2018-11-03_disboard-genesis.png"
+  },
+  {
+    "date": "4 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 112
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 108
+        },
+        {
+          "name": "Makina",
+          "country": "us",
+          "score": 98
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 75
+        },
+        {
+          "name": "Scales",
+          "country": "mx",
+          "score": 58
+        }
+      ],
+      "score": 531,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Immortal Prophecy",
+      "players": [
+        {
+          "name": "Mike",
+          "country": "us",
+          "score": 98
+        },
+        {
+          "name": "RubenD",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Aria",
+          "country": "us",
+          "score": 84
+        },
+        {
+          "name": "Rei",
+          "country": "fr",
+          "score": 77
+        },
+        {
+          "name": "Storm",
+          "country": "us",
+          "score": 64
+        },
+        {
+          "name": "Alpha",
+          "country": "us",
+          "score": 42
+        }
+      ],
+      "score": 453,
+      "penalty": 0
+    },
+    "image": "2018-11-04_disboard-immortal-prophecy.png"
+  },
+  {
+    "date": "4 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 100
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 92
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 67
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 56
+        }
+      ],
+      "score": 402,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inka Warriors",
+      "players": [
+        {
+          "name": "Kenobi",
+          "country": "mx",
+          "score": 61
+        },
+        {
+          "name": "Martin",
+          "country": "mx",
+          "score": 60
+        },
+        {
+          "name": "Baau",
+          "country": "mx",
+          "score": 60
+        },
+        {
+          "name": "Dann",
+          "country": "mx",
+          "score": 58
+        },
+        {
+          "name": "Balki",
+          "country": "us",
+          "score": 55
+        }
+      ],
+      "score": 294,
+      "penalty": 0
+    },
+    "image": "2018-11-04_disboard-inka-warriors.png"
+  },
+  {
+    "date": "4 Nov 2018",
+    "host": {
+      "team": "Jean Pierre Papin",
+      "players": [
+        {
+          "name": "Tubzaj",
+          "country": "fr",
+          "score": 110
+        },
+        {
+          "name": "Gab",
+          "country": "fr",
+          "score": 93
+        },
+        {
+          "name": "Dydy",
+          "country": "fr",
+          "score": 93
+        },
+        {
+          "name": "Dale",
+          "country": "fr",
+          "score": 92
+        },
+        {
+          "name": "Zorm",
+          "country": "fr",
+          "score": 84
+        },
+        {
+          "name": "Mrn",
+          "country": "fr",
+          "score": 84
+        }
+      ],
+      "score": 556,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 103
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Makina",
+          "country": "hn",
+          "score": 75
+        },
+        {
+          "name": "Vic",
+          "country": "co",
+          "score": 71
+        },
+        {
+          "name": "Nox",
+          "country": "es",
+          "score": 55
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 48
+        }
+      ],
+      "score": 428,
+      "penalty": 0
+    },
+    "image": "2018-11-04_jean-pierre-papin-disboard.png"
+  },
+  {
+    "date": "5 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 106
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Pulga",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 68
+        },
+        {
+          "name": "Emilio",
+          "country": "it",
+          "score": 68
+        }
+      ],
+      "score": 441,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inka Warriors",
+      "players": [
+        {
+          "name": "Campeón",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Martin",
+          "country": "mx",
+          "score": 55
+        },
+        {
+          "name": "Dann",
+          "country": "mx",
+          "score": 54
+        },
+        {
+          "name": "Dari",
+          "country": "us",
+          "score": 45
+        },
+        {
+          "name": "JarJar",
+          "country": "mx",
+          "score": 31
+        }
+      ],
+      "score": 255,
+      "penalty": 0
+    },
+    "image": "2018-11-05_disboard-inka-warriors.png"
+  },
+  {
+    "date": "5 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 130
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 100
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 94
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 73
+        },
+        {
+          "name": "Cute",
+          "country": "mx",
+          "score": 58
+        },
+        {
+          "name": "Hekapoo",
+          "country": "mx",
+          "score": 41
+        }
+      ],
+      "score": 496,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 114
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Zaikai",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 65
+        }
+      ],
+      "score": 488,
+      "penalty": 0
+    },
+    "image": "2018-11-05_disboard-team-rocket.png"
+  },
+  {
+    "date": "7 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 117
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 116
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 107
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 104
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 86
+        },
+        {
+          "name": "Ele",
+          "country": "do",
+          "score": 80
+        }
+      ],
+      "score": 610,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Noob Reborn",
+      "players": [
+        {
+          "name": "Malobot",
+          "country": "mx",
+          "score": 73
+        },
+        {
+          "name": "Jotabe",
+          "country": "cl",
+          "score": 72
+        },
+        {
+          "name": "Mhab",
+          "country": "cl",
+          "score": 66
+        },
+        {
+          "name": "Mago",
+          "country": "cl",
+          "score": 63
+        },
+        {
+          "name": "Elian",
+          "country": "us",
+          "score": 56
+        },
+        {
+          "name": "Lycam",
+          "country": "cl",
+          "score": 44
+        }
+      ],
+      "score": 374,
+      "penalty": 0
+    },
+    "image": "2018-11-07_disboard-noob-reborn.png"
+  },
+  {
+    "date": "10 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ketz",
+          "country": "mx",
+          "score": 129
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 107
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 89
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 88
+        },
+        {
+          "name": "Marki",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Eletrn",
+          "country": "do",
+          "score": 28
+        }
+      ],
+      "score": 522,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inka Warriors",
+      "players": [
+        {
+          "name": "Kenobi",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Mauricio",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Baau",
+          "country": "mx",
+          "score": 79
+        },
+        {
+          "name": "Martin",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Campeon",
+          "country": "mx",
+          "score": 76
+        },
+        {
+          "name": "JarJar",
+          "country": "mx",
+          "score": 58
+        }
+      ],
+      "score": 462,
+      "penalty": 0
+    },
+    "image": "2018-11-10_disboard-inka-warriors.png"
+  },
+  {
+    "date": "10 Nov 2018",
+    "host": {
+      "team": "Noob Reborn",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "cl",
+          "score": 90
+        },
+        {
+          "name": "Hexia",
+          "country": "cl",
+          "score": 89
+        },
+        {
+          "name": "Kuroba",
+          "country": "cl",
+          "score": 87
+        },
+        {
+          "name": "Spicy",
+          "country": "us",
+          "score": 73
+        },
+        {
+          "name": "Jotabe",
+          "country": "cl",
+          "score": 56
+        }
+      ],
+      "score": 395,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 71
+        },
+        {
+          "name": "Little",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 55
+        },
+        {
+          "name": "Quake",
+          "country": "es",
+          "score": 30
+        }
+      ],
+      "score": 301,
+      "penalty": 0
+    },
+    "image": "2018-11-10_noob-reborn-disboard.png"
+  },
+  {
+    "date": "11 Nov 2018",
+    "host": {
+      "team": "Dynamite",
+      "players": [
+        {
+          "name": "Batboo",
+          "country": "us",
+          "score": 108
+        },
+        {
+          "name": "Swaga",
+          "country": null,
+          "score": 96
+        },
+        {
+          "name": "Fuko",
+          "country": "gb",
+          "score": 79
+        },
+        {
+          "name": "Captain",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Qadim",
+          "country": "nl",
+          "score": 69
+        },
+        {
+          "name": "Eliam",
+          "country": "cl",
+          "score": 67
+        }
+      ],
+      "score": 497,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 105
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 98
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 85
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 73
+        },
+        {
+          "name": "Ketz",
+          "country": "mx",
+          "score": 69
+        },
+        {
+          "name": "Compas",
+          "country": "mx",
+          "score": 57
+        }
+      ],
+      "score": 487,
+      "penalty": 0
+    },
+    "image": "2018-11-11_dynamite-disboard.png"
+  },
+  {
+    "date": "11 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 109
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 94
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 73
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 73
+        },
+        {
+          "name": "Quake",
+          "country": "es",
+          "score": 19
+        }
+      ],
+      "score": 368,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Noob Reborn",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "us",
+          "score": 81
+        },
+        {
+          "name": "Kuroba",
+          "country": "cl",
+          "score": 78
+        },
+        {
+          "name": "Malobi",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Claudi",
+          "country": "us",
+          "score": 55
+        },
+        {
+          "name": "Spicy",
+          "country": "us",
+          "score": 44
+        }
+      ],
+      "score": 328,
+      "penalty": 0
+    },
+    "image": "2018-11-11_disboard-noob-reborn.png"
+  },
+  {
+    "date": "12 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 87
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 83
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 65
+        }
+      ],
+      "score": 398,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Brantios",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Ebart",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "Hiro",
+          "country": "es",
+          "score": 55
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 51
+        },
+        {
+          "name": "Danipro",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 298,
+      "penalty": 0
+    },
+    "image": "2018-11-12_disboard-black-wolves.png"
+  },
+  {
+    "date": "13 Nov 2018",
+    "host": {
+      "team": "Immortal Prophecy",
+      "players": [
+        {
+          "name": "Mike",
+          "country": "us",
+          "score": 124
+        },
+        {
+          "name": "Talents",
+          "country": "ca",
+          "score": 120
+        },
+        {
+          "name": "Nick",
+          "country": "us",
+          "score": 100
+        },
+        {
+          "name": "Apophis",
+          "country": "us",
+          "score": 85
+        },
+        {
+          "name": "s",
+          "country": null,
+          "score": 80
+        },
+        {
+          "name": "Aidan",
+          "country": "us",
+          "score": 70
+        }
+      ],
+      "score": 579,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 94
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 67
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "Ele",
+          "country": "do",
+          "score": 65
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 64
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 50
+        }
+      ],
+      "score": 405,
+      "penalty": 0
+    },
+    "image": "2018-11-13_immortal-prophecy-disboard.png"
+  },
+  {
+    "date": "14 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 121
+        },
+        {
+          "name": "Juls",
+          "country": "it",
+          "score": 120
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 92
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 73
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 72
+        }
+      ],
+      "score": 569,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Mandarina de Schrodinger",
+      "players": [
+        {
+          "name": "Carlos",
+          "country": "us",
+          "score": 83
+        },
+        {
+          "name": "Fariña",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "W",
+          "country": "es",
+          "score": 80
+        },
+        {
+          "name": "Vikler",
+          "country": "es",
+          "score": 63
+        },
+        {
+          "name": "Kimbo",
+          "country": "es",
+          "score": 57
+        },
+        {
+          "name": "Guito",
+          "country": "es",
+          "score": 51
+        }
+      ],
+      "score": 415,
+      "penalty": 0
+    },
+    "image": "2018-11-14_disboard-mandarina-de-schrodinger.png"
+  },
+  {
+    "date": "16 Nov 2018",
+    "host": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Engel",
+          "country": "cl",
+          "score": 105
+        },
+        {
+          "name": "Huge",
+          "country": "fr",
+          "score": 105
+        },
+        {
+          "name": "Marshh",
+          "country": "us",
+          "score": 88
+        },
+        {
+          "name": "Barn",
+          "country": "gb",
+          "score": 87
+        },
+        {
+          "name": "Spec",
+          "country": "gb",
+          "score": 80
+        },
+        {
+          "name": "Beter",
+          "country": "mx",
+          "score": 74
+        }
+      ],
+      "score": 539,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Sergio/Larry",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 83
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 76
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 75
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 69
+        },
+        {
+          "name": "Eletrn",
+          "country": "do",
+          "score": 40
+        }
+      ],
+      "score": 445,
+      "penalty": 0
+    },
+    "image": "2018-11-16_inflow-disboard.png"
+  },
+  {
+    "date": "17 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 104
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 102
+        },
+        {
+          "name": "Ketz",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Nico",
+          "country": "cl",
+          "score": 89
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 84
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 72
+        }
+      ],
+      "score": 542,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Dynamite",
+      "players": [
+        {
+          "name": "Eliam",
+          "country": "cl",
+          "score": 82
+        },
+        {
+          "name": "Erik",
+          "country": null,
+          "score": 76
+        },
+        {
+          "name": "Batboo",
+          "country": "us",
+          "score": 73
+        },
+        {
+          "name": "Mitch",
+          "country": "us",
+          "score": 73
+        },
+        {
+          "name": "Quadim",
+          "country": "nl",
+          "score": 73
+        },
+        {
+          "name": "Divine",
+          "country": "us",
+          "score": 65
+        }
+      ],
+      "score": 442,
+      "penalty": 0
+    },
+    "image": "2018-11-17_disboard-dynamite.png"
+  },
+  {
+    "date": "17 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "es",
+          "score": 128
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 94
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 86
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 86
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Alozy",
+          "country": "mx",
+          "score": 47
+        }
+      ],
+      "score": 511,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Sergish",
+          "country": "es",
+          "score": 108
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 103
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 64
+        },
+        {
+          "name": "Manup10",
+          "country": "es",
+          "score": 63
+        }
+      ],
+      "score": 473,
+      "penalty": 0
+    },
+    "image": "2018-11-17_disboard-team-rocket.png"
+  },
+  {
+    "date": "18 Nov 2018",
+    "host": {
+      "team": "Immortal Prophecy",
+      "players": [
+        {
+          "name": "Julian",
+          "country": "co",
+          "score": 138
+        },
+        {
+          "name": "Mike",
+          "country": "us",
+          "score": 88
+        },
+        {
+          "name": "Talents",
+          "country": "ca",
+          "score": 78
+        },
+        {
+          "name": "Jennie",
+          "country": "us",
+          "score": 76
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 68
+        },
+        {
+          "name": "Storm",
+          "country": "us",
+          "score": 65
+        }
+      ],
+      "score": 513,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Energy",
+          "country": "us",
+          "score": 103
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 94
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 85
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 82
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 66
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 41
+        }
+      ],
+      "score": 471,
+      "penalty": 0
+    },
+    "image": "2018-11-18_immortal-prophecy-disboard.png"
+  },
+  {
+    "date": "18 Nov 2018",
+    "host": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 140
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 91
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Vizen",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 73
+        },
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 72
+        }
+      ],
+      "score": 541,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 104
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 103
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 95
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 83
+        },
+        {
+          "name": "Quake",
+          "country": "es",
+          "score": 38
+        },
+        {
+          "name": "Bot",
+          "country": null,
+          "score": 20
+        }
+      ],
+      "score": 443,
+      "penalty": 0
+    },
+    "image": "2018-11-18_team-rocket-disboard.png"
+  },
+  {
+    "date": "19 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 85
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 75
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 71
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 65
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 55
+        }
+      ],
+      "score": 351,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Todo Meco",
+      "players": [
+        {
+          "name": "Huayra",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 74
+        },
+        {
+          "name": "Jez",
+          "country": "gb",
+          "score": 67
+        },
+        {
+          "name": "Cris",
+          "country": "mx",
+          "score": 66
+        },
+        {
+          "name": "Javier",
+          "country": "it",
+          "score": 51
+        }
+      ],
+      "score": 345,
+      "penalty": 0
+    },
+    "image": "2018-11-19_disboard-todo-meco.png"
+  },
+  {
+    "date": "21 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 105
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 93
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 83
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 48
+        }
+      ],
+      "score": 392,
+      "penalty": -14
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "CrisPKT",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Drag",
+          "country": "it",
+          "score": 69
+        },
+        {
+          "name": "Sarko",
+          "country": "es",
+          "score": 52
+        },
+        {
+          "name": "YouKgm",
+          "country": "es",
+          "score": 51
+        },
+        {
+          "name": "DraceonPro",
+          "country": "es",
+          "score": 43
+        }
+      ],
+      "score": 290,
+      "penalty": 0
+    },
+    "image": "2018-11-21_disboard-black-wolves.png"
+  },
+  {
+    "date": "21 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 104
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 88
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 82
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 62
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 56
+        }
+      ],
+      "score": 392,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 80
+        },
+        {
+          "name": "TSM8",
+          "country": "fr",
+          "score": 64
+        },
+        {
+          "name": "LMDS",
+          "country": "fr",
+          "score": 62
+        },
+        {
+          "name": "Zappg",
+          "country": "de",
+          "score": 59
+        },
+        {
+          "name": "Pasxali",
+          "country": "de",
+          "score": 39
+        }
+      ],
+      "score": 304,
+      "penalty": 0
+    },
+    "image": "2018-11-21_disboard-horizon.png"
+  },
+  {
+    "date": "22 Nov 2018",
+    "host": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 105
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 70
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 62
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 58
+        },
+        {
+          "name": "IceMan",
+          "country": "es",
+          "score": 57
+        }
+      ],
+      "score": 352,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 78
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 73
+        },
+        {
+          "name": "Pulga",
+          "country": "mx",
+          "score": 73
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 68
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 52
+        }
+      ],
+      "score": 344,
+      "penalty": 0
+    },
+    "image": "2018-11-22_team-rocket-disboard.png"
+  },
+  {
+    "date": "23 Nov 2018",
+    "host": {
+      "team": "World Friend",
+      "players": [
+        {
+          "name": "Mars",
+          "country": "fr",
+          "score": 121
+        },
+        {
+          "name": "Beast",
+          "country": "fr",
+          "score": 117
+        },
+        {
+          "name": "Vegan",
+          "country": null,
+          "score": 94
+        },
+        {
+          "name": "Flaco",
+          "country": "fr",
+          "score": 91
+        },
+        {
+          "name": "Huglou",
+          "country": null,
+          "score": 78
+        },
+        {
+          "name": "Kupoo",
+          "country": "fr",
+          "score": 40
+        }
+      ],
+      "score": 541,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 94
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 89
+        },
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Lapis",
+          "country": "hn",
+          "score": 69
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 60
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 51
+        }
+      ],
+      "score": 443,
+      "penalty": 0
+    },
+    "image": "2018-11-23_world-friend-disboard.png"
+  },
+  {
+    "date": "23 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 113
+        },
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 98
+        },
+        {
+          "name": "Lapis",
+          "country": "hn",
+          "score": 86
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 84
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 69
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 65
+        }
+      ],
+      "score": 515,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Xocas",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 86
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Banyo",
+          "country": "es",
+          "score": 46
+        }
+      ],
+      "score": 469,
+      "penalty": 0
+    },
+    "image": "2018-11-23_disboard-team-rocket.png"
+  },
+  {
+    "date": "23 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 119
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 96
+        },
+        {
+          "name": "Lapis",
+          "country": "hn",
+          "score": 88
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 66
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 63
+        }
+      ],
+      "score": 432,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Atenea Gamers",
+      "players": [
+        {
+          "name": "Seergio",
+          "country": "es",
+          "score": 74
+        },
+        {
+          "name": "Cappy",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Diego",
+          "country": "mx",
+          "score": 52
+        },
+        {
+          "name": "Moy",
+          "country": "es",
+          "score": 50
+        },
+        {
+          "name": "Leira",
+          "country": "us",
+          "score": 34
+        }
+      ],
+      "score": 264,
+      "penalty": 0
+    },
+    "image": "2018-11-23_disboard-atenea-gamers.png"
+  },
+  {
+    "date": "24 Nov 2018",
+    "host": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Duncan",
+          "country": "nl",
+          "score": 124
+        },
+        {
+          "name": "Sebas",
+          "country": "cl",
+          "score": 112
+        },
+        {
+          "name": "Enwhy",
+          "country": "fr",
+          "score": 93
+        },
+        {
+          "name": ":0",
+          "country": "gb",
+          "score": 82
+        },
+        {
+          "name": "Spec",
+          "country": "us",
+          "score": 71
+        },
+        {
+          "name": "Joshua",
+          "country": "us",
+          "score": 25
+        }
+      ],
+      "score": 507,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Cute",
+          "country": "es",
+          "score": 93
+        },
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 88
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 87
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 85
+        },
+        {
+          "name": "Player",
+          "country": "cl",
+          "score": 79
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 45
+        }
+      ],
+      "score": 477,
+      "penalty": 0
+    },
+    "image": "2018-11-24_inflow-disboard.png"
+  },
+  {
+    "date": "24 Nov 2018",
+    "host": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 108
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Meraky",
+          "country": "es",
+          "score": 78
+        },
+        {
+          "name": "Unai",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 69
+        }
+      ],
+      "score": 493,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 109
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 91
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 89
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 77
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 64
+        },
+        {
+          "name": "Alozy",
+          "country": "es",
+          "score": 61
+        }
+      ],
+      "score": 491,
+      "penalty": 0
+    },
+    "image": "2018-11-24_team-rocket-disboard.png"
+  },
+  {
+    "date": "25 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 100
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 84
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 80
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 73
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 67
+        }
+      ],
+      "score": 404,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Nintenhype",
+      "players": [
+        {
+          "name": "Ever",
+          "country": "es",
+          "score": 71
+        },
+        {
+          "name": "Tokoro",
+          "country": "es",
+          "score": 69
+        },
+        {
+          "name": "Nox",
+          "country": "es",
+          "score": 55
+        },
+        {
+          "name": "Miro",
+          "country": "es",
+          "score": 51
+        },
+        {
+          "name": "Evoli",
+          "country": "es",
+          "score": 46
+        }
+      ],
+      "score": 292,
+      "penalty": 0
+    },
+    "image": "2018-11-25_disboard-nintenhype.png"
+  },
+  {
+    "date": "26 Nov 2018",
+    "host": {
+      "team": "Yoshi Family",
+      "players": [
+        {
+          "name": "Ryan",
+          "country": "fr",
+          "score": 97
+        },
+        {
+          "name": "Custa",
+          "country": "fr",
+          "score": 95
+        },
+        {
+          "name": "Aure",
+          "country": "fr",
+          "score": 90
+        },
+        {
+          "name": "Johann",
+          "country": "fr",
+          "score": 79
+        },
+        {
+          "name": "Alexxx",
+          "country": "fr",
+          "score": 74
+        },
+        {
+          "name": "Ray",
+          "country": "fr",
+          "score": 71
+        }
+      ],
+      "score": 506,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 111
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 90
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 89
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 80
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 59
+        },
+        {
+          "name": "Cute",
+          "country": "es",
+          "score": 49
+        }
+      ],
+      "score": 478,
+      "penalty": 0
+    },
+    "image": "2018-11-26_yoshi-family-disboard.png"
+  },
+  {
+    "date": "27 Nov 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 120
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 95
+        },
+        {
+          "name": "Pulga",
+          "country": "mx",
+          "score": 89
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 87
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 58
+        }
+      ],
+      "score": 546,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Valt",
+          "country": "es",
+          "score": 99
+        },
+        {
+          "name": "Danipro",
+          "country": "es",
+          "score": 95
+        },
+        {
+          "name": "Carla",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Poru",
+          "country": "es",
+          "score": 62
+        },
+        {
+          "name": "Ebart",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Leyenda",
+          "country": "es",
+          "score": 47
+        }
+      ],
+      "score": 438,
+      "penalty": 0
+    },
+    "image": "2018-11-27_disboard-black-wolves.png"
+  },
+  {
+    "date": "1 Dec 2018",
+    "host": {
+      "team": "Aurora",
+      "players": [
+        {
+          "name": "Darky",
+          "country": "us",
+          "score": 127
+        },
+        {
+          "name": "Civil",
+          "country": "us",
+          "score": 100
+        },
+        {
+          "name": "Jason",
+          "country": "us",
+          "score": 92
+        },
+        {
+          "name": "Shii",
+          "country": null,
+          "score": 87
+        },
+        {
+          "name": "Rylan",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Din",
+          "country": "ca",
+          "score": 57
+        }
+      ],
+      "score": 543,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Energy",
+          "country": "us",
+          "score": 111
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "RafaD",
+          "country": "es",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 65
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 59
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 38
+        }
+      ],
+      "score": 441,
+      "penalty": 0
+    },
+    "image": "2018-12-01_aurora-disboard.png"
+  },
+  {
+    "date": "2 Dec 2018",
+    "host": {
+      "team": "Sparta",
+      "players": [
+        {
+          "name": "Gucci",
+          "country": "us",
+          "score": 141
+        },
+        {
+          "name": "Jordie",
+          "country": "gb",
+          "score": 94
+        },
+        {
+          "name": "Craig",
+          "country": "gb",
+          "score": 92
+        },
+        {
+          "name": "Aure",
+          "country": "fr",
+          "score": 82
+        },
+        {
+          "name": "Quan",
+          "country": "us",
+          "score": 69
+        },
+        {
+          "name": "Mel",
+          "country": "fr",
+          "score": 55
+        }
+      ],
+      "score": 533,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ketz",
+          "country": "mx",
+          "score": 90
+        },
+        {
+          "name": "Makina",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Emilo",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Carlos",
+          "country": "mx",
+          "score": 68
+        },
+        {
+          "name": "Axel11",
+          "country": "mx",
+          "score": 68
+        }
+      ],
+      "score": 451,
+      "penalty": 0
+    },
+    "image": "2018-12-02_sparta-disboard.jpg"
+  },
+  {
+    "date": "2 Dec 2018",
+    "host": {
+      "team": "Sparta",
+      "players": [
+        {
+          "name": "Gucci",
+          "country": "us",
+          "score": 141
+        },
+        {
+          "name": "Jordie",
+          "country": "gb",
+          "score": 94
+        },
+        {
+          "name": "Craig",
+          "country": "gb",
+          "score": 92
+        },
+        {
+          "name": "Aure",
+          "country": "fr",
+          "score": 82
+        },
+        {
+          "name": "Quan",
+          "country": "us",
+          "score": 69
+        },
+        {
+          "name": "Mel",
+          "country": "fr",
+          "score": 55
+        }
+      ],
+      "score": 533,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ketz",
+          "country": "mx",
+          "score": 90
+        },
+        {
+          "name": "Makina",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Emilo",
+          "country": "mx",
+          "score": 70
+        },
+        {
+          "name": "Carlos",
+          "country": "mx",
+          "score": 68
+        },
+        {
+          "name": "Axel11",
+          "country": "mx",
+          "score": 68
+        }
+      ],
+      "score": 451,
+      "penalty": 0
+    },
+    "image": "2018-12-02_sparta-disboard-2.jpg"
+  },
+  {
+    "date": "3 Dec 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 121
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 108
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 96
+        },
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 94
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 65
+        },
+        {
+          "name": "Zeta",
+          "country": "us",
+          "score": 60
+        }
+      ],
+      "score": 544,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Bermus",
+          "country": "es",
+          "score": 84
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Zarkal",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Unai",
+          "country": "es",
+          "score": 76
+        },
+        {
+          "name": "Alpha",
+          "country": "es",
+          "score": 43
+        }
+      ],
+      "score": 440,
+      "penalty": 0
+    },
+    "image": "2018-12-03_disboard-team-rocket.png"
+  },
+  {
+    "date": "4 Dec 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 88
+        },
+        {
+          "name": "Scales",
+          "country": "mx",
+          "score": 84
+        },
+        {
+          "name": "R",
+          "country": "mx",
+          "score": 73
+        },
+        {
+          "name": "Zeta",
+          "country": "us",
+          "score": 59
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 55
+        }
+      ],
+      "score": 359,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Final Emblem",
+      "players": [
+        {
+          "name": "Claw",
+          "country": "es",
+          "score": 87
+        },
+        {
+          "name": "JonyTgn",
+          "country": "es",
+          "score": 83
+        },
+        {
+          "name": "Lulu",
+          "country": "es",
+          "score": 69
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 68
+        },
+        {
+          "name": "Corpetit",
+          "country": "es",
+          "score": 30
+        }
+      ],
+      "score": 337,
+      "penalty": 0
+    },
+    "image": "2018-12-04_disboard-final-emblem.png"
+  },
+  {
+    "date": "4 Dec 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Yiyo",
+          "country": "cl",
+          "score": 105
+        },
+        {
+          "name": "Makina",
+          "country": "us",
+          "score": 95
+        },
+        {
+          "name": "zetAAAA",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 74
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 74
+        }
+      ],
+      "score": 428,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Zunder Karts",
+      "players": [
+        {
+          "name": "Suo",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "Andres",
+          "country": "us",
+          "score": 43
+        },
+        {
+          "name": "Mario",
+          "country": "es",
+          "score": 41
+        },
+        {
+          "name": "Jovi04",
+          "country": "es",
+          "score": 41
+        }
+      ],
+      "score": 268,
+      "penalty": 0
+    },
+    "image": "2018-12-04_disboard-zunder-karts.png"
+  },
+  {
+    "date": "4 Dec 2018",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "R",
+          "country": "mx",
+          "score": 99
+        },
+        {
+          "name": "Rolex",
+          "country": "co",
+          "score": 85
+        },
+        {
+          "name": "Kaiba",
+          "country": "mx",
+          "score": 75
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 74
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 54
+        }
+      ],
+      "score": 387,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 87
+        },
+        {
+          "name": "Iceman",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Bokeron",
+          "country": "es",
+          "score": 66
+        },
+        {
+          "name": "Sergish/Zarkal",
+          "country": "es",
+          "score": 49
+        },
+        {
+          "name": "Orion",
+          "country": "es",
+          "score": 40
+        }
+      ],
+      "score": 309,
+      "penalty": 0
+    },
+    "image": "2018-12-04_disboard-team-rocket.png"
+  },
+  {
+    "date": "27 Dec 2018",
+    "host": {
+      "team": "Star Clan",
+      "players": [
+        {
+          "name": "Rylan",
+          "country": "us",
+          "score": 113
+        },
+        {
+          "name": "Huayra",
+          "country": "it",
+          "score": 107
+        },
+        {
+          "name": "Mike",
+          "country": "us",
+          "score": 101
+        },
+        {
+          "name": "Storm",
+          "country": "us",
+          "score": 99
+        },
+        {
+          "name": "SuperFX",
+          "country": "us",
+          "score": 90
+        },
+        {
+          "name": "(Japo)",
+          "country": "jp",
+          "score": 62
+        }
+      ],
+      "score": 572,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "mx",
+          "score": 107
+        },
+        {
+          "name": "Roguee",
+          "country": "it",
+          "score": 93
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 71
+        },
+        {
+          "name": "Axel",
+          "country": "mx",
+          "score": 49
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 48
+        },
+        {
+          "name": "Cloud",
+          "country": "mx",
+          "score": 44
+        }
+      ],
+      "score": 412,
+      "penalty": 0
+    },
+    "image": "2018-12-27_star-clan-disboard.png"
+  },
+  {
+    "date": "1 Jan 2019",
+    "host": {
+      "team": "Wii Elite Clan",
+      "players": [
+        {
+          "name": "Japo",
+          "country": "jp",
+          "score": 97
+        },
+        {
+          "name": "Arcana",
+          "country": "de",
+          "score": 92
+        },
+        {
+          "name": "Kaneki",
+          "country": "de",
+          "score": 50
+        },
+        {
+          "name": "Josch",
+          "country": "de",
+          "score": 21
+        }
+      ],
+      "score": 260,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 71
+        },
+        {
+          "name": "Zeta",
+          "country": "us",
+          "score": 55
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 45
+        },
+        {
+          "name": "Cloud",
+          "country": "mx",
+          "score": 37
+        }
+      ],
+      "score": 208,
+      "penalty": 0
+    },
+    "image": "2019-01-01_wii-elite-clan-disboard.png"
+  },
+  {
+    "date": "1 Jan 2019",
+    "host": {
+      "team": "Battle Cry",
+      "players": [
+        {
+          "name": "MLKKK",
+          "country": "ca",
+          "score": 117
+        },
+        {
+          "name": "Mitch",
+          "country": "us",
+          "score": 93
+        },
+        {
+          "name": "Rodger",
+          "country": "us",
+          "score": 93
+        },
+        {
+          "name": "Hikaru",
+          "country": "de",
+          "score": 86
+        },
+        {
+          "name": "Rainbow",
+          "country": "us",
+          "score": 68
+        },
+        {
+          "name": "Bc",
+          "country": "us",
+          "score": 54
+        }
+      ],
+      "score": 511,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 100
+        },
+        {
+          "name": "Nico",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Fabri",
+          "country": "mx",
+          "score": 90
+        },
+        {
+          "name": "Axel",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 59
+        },
+        {
+          "name": "Cloud",
+          "country": "mx",
+          "score": 46
+        }
+      ],
+      "score": 473,
+      "penalty": 0
+    },
+    "image": "2019-01-01_battle-cry-disboard.png"
+  },
+  {
+    "date": "2 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 147
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 106
+        },
+        {
+          "name": "Mattex",
+          "country": "it",
+          "score": 103
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Diego",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 63
+        }
+      ],
+      "score": 598,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Aesthetic Thunderbolt",
+      "players": [
+        {
+          "name": "At",
+          "country": "us",
+          "score": 86
+        },
+        {
+          "name": "Mania",
+          "country": "us",
+          "score": 86
+        },
+        {
+          "name": "Xennxo",
+          "country": "us",
+          "score": 68
+        },
+        {
+          "name": "Alfon",
+          "country": "es",
+          "score": 53
+        },
+        {
+          "name": "Lale",
+          "country": "co",
+          "score": 48
+        },
+        {
+          "name": "Slayer",
+          "country": "mx",
+          "score": 45
+        }
+      ],
+      "score": 386,
+      "penalty": 0
+    },
+    "image": "2019-01-02_disboard-aesthetic-thunderbolt.png"
+  },
+  {
+    "date": "4 Jan 2019",
+    "host": {
+      "team": ":)",
+      "players": [
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 136
+        },
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 126
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 97
+        },
+        {
+          "name": "mlp",
+          "country": "mx",
+          "score": 72
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 59
+        },
+        {
+          "name": "Quake",
+          "country": "fr",
+          "score": 41
+        }
+      ],
+      "score": 531,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 92
+        },
+        {
+          "name": "iceMan",
+          "country": "es",
+          "score": 90
+        },
+        {
+          "name": "Traidor",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "ミ Owned",
+          "country": "es",
+          "score": 77
+        },
+        {
+          "name": "Muffin",
+          "country": "mx",
+          "score": 73
+        },
+        {
+          "name": "IVAN",
+          "country": "es",
+          "score": 39
+        }
+      ],
+      "score": 453,
+      "penalty": 0
+    },
+    "image": "2019-01-04_unknown-team-rocket.png"
+  },
+  {
+    "date": "9 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 115
+        },
+        {
+          "name": "Axel",
+          "country": "it",
+          "score": 109
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 84
+        },
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 78
+        },
+        {
+          "name": "Zeta",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 48
+        }
+      ],
+      "score": 512,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Battle Cry",
+      "players": [
+        {
+          "name": "Mitch",
+          "country": "us",
+          "score": 129
+        },
+        {
+          "name": "RyanBot",
+          "country": "us",
+          "score": 87
+        },
+        {
+          "name": "Japo",
+          "country": "us",
+          "score": 85
+        },
+        {
+          "name": "P",
+          "country": "us",
+          "score": 80
+        },
+        {
+          "name": "Mr. bee",
+          "country": "us",
+          "score": 59
+        },
+        {
+          "name": "Tinker",
+          "country": "us",
+          "score": 32
+        }
+      ],
+      "score": 472,
+      "penalty": 0
+    },
+    "image": "2019-01-09_disboard-battle-cry.png"
+  },
+  {
+    "date": "12 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Purple",
+          "country": "mx",
+          "score": 109
+        },
+        {
+          "name": "Roguee",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Zeta",
+          "country": "us",
+          "score": 66
+        },
+        {
+          "name": "Caizer/Makina",
+          "country": "co",
+          "score": 63
+        }
+      ],
+      "score": 412,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Aesthetic Thunderbolt",
+      "players": [
+        {
+          "name": "Xennxo",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Mighty",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "At",
+          "country": "us",
+          "score": 59
+        },
+        {
+          "name": "Slayer",
+          "country": "mx",
+          "score": 44
+        },
+        {
+          "name": "Diego",
+          "country": "us",
+          "score": 44
+        }
+      ],
+      "score": 284,
+      "penalty": 0
+    },
+    "image": "2019-01-12_disboard-aesthetic-thunderbolt.png"
+  },
+  {
+    "date": "12 Jan 2019",
+    "host": {
+      "team": "Dynamite",
+      "players": [
+        {
+          "name": "Shaiman",
+          "country": "nl",
+          "score": 112
+        },
+        {
+          "name": "Den",
+          "country": "gr",
+          "score": 112
+        },
+        {
+          "name": "Nick",
+          "country": "us",
+          "score": 97
+        },
+        {
+          "name": "Batbou",
+          "country": "us",
+          "score": 96
+        },
+        {
+          "name": "DY",
+          "country": "gb",
+          "score": 87
+        },
+        {
+          "name": "Erik",
+          "country": "se",
+          "score": 79
+        }
+      ],
+      "score": 583,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Zombie",
+          "country": "it",
+          "score": 76
+        },
+        {
+          "name": "Purple",
+          "country": "mx",
+          "score": 71
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 64
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 63
+        },
+        {
+          "name": "Drack RQ",
+          "country": "es",
+          "score": 36
+        }
+      ],
+      "score": 401,
+      "penalty": 0
+    },
+    "image": "2019-01-12_dynamite-disboard.png"
+  },
+  {
+    "date": "13 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 119
+        },
+        {
+          "name": "Pulga",
+          "country": "mx",
+          "score": 109
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 78
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 66
+        },
+        {
+          "name": "Joe",
+          "country": "us",
+          "score": 66
+        }
+      ],
+      "score": 514,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Battle Cry",
+      "players": [
+        {
+          "name": "Arti",
+          "country": "ca",
+          "score": 97
+        },
+        {
+          "name": "Japo2",
+          "country": "us",
+          "score": 89
+        },
+        {
+          "name": "Merc",
+          "country": "us",
+          "score": 89
+        },
+        {
+          "name": "Japo",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Vivid",
+          "country": "us",
+          "score": 68
+        },
+        {
+          "name": "Mitch",
+          "country": "us",
+          "score": 49
+        }
+      ],
+      "score": 470,
+      "penalty": 0
+    },
+    "image": "2019-01-13_disboard-battle-cry.png"
+  },
+  {
+    "date": "13 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 88
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 74
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 53
+        },
+        {
+          "name": "Joe",
+          "country": "us",
+          "score": 49
+        }
+      ],
+      "score": 264,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Aesthetic Thunderbolt",
+      "players": [
+        {
+          "name": "Santy",
+          "country": "us",
+          "score": 79
+        },
+        {
+          "name": "Kimbo",
+          "country": "us",
+          "score": 51
+        },
+        {
+          "name": "Mighty",
+          "country": "us",
+          "score": 37
+        },
+        {
+          "name": "Alfon",
+          "country": "es",
+          "score": 37
+        }
+      ],
+      "score": 204,
+      "penalty": 0
+    },
+    "image": "2019-01-13_disboard-aesthetic-thunderbolt.png"
+  },
+  {
+    "date": "13 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 136
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 115
+        },
+        {
+          "name": "Cris",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 79
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 76
+        }
+      ],
+      "score": 599,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Coco/Gucci",
+          "country": "us",
+          "score": 83
+        },
+        {
+          "name": "Quan4sho",
+          "country": "us",
+          "score": 77
+        },
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 76
+        },
+        {
+          "name": "Cherry",
+          "country": "gb",
+          "score": 69
+        },
+        {
+          "name": "Stunky",
+          "country": "gb",
+          "score": 49
+        },
+        {
+          "name": "Impa",
+          "country": "gb",
+          "score": 31
+        }
+      ],
+      "score": 385,
+      "penalty": 0
+    },
+    "image": "2019-01-13_disboard-horizon.png"
+  },
+  {
+    "date": "15 Jan 2019",
+    "host": {
+      "team": "MagiKart Community",
+      "players": [
+        {
+          "name": "Babou",
+          "country": "co",
+          "score": 112
+        },
+        {
+          "name": "Wolfy",
+          "country": "fr",
+          "score": 104
+        },
+        {
+          "name": "Flaco",
+          "country": "es",
+          "score": 97
+        },
+        {
+          "name": "Mimi",
+          "country": "fr",
+          "score": 82
+        },
+        {
+          "name": "Seyko",
+          "country": "fr",
+          "score": 54
+        },
+        {
+          "name": "Fyrox",
+          "country": "fr",
+          "score": 53
+        }
+      ],
+      "score": 502,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "mx",
+          "score": 116
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 95
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 81
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 79
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 78
+        },
+        {
+          "name": "Riccio",
+          "country": "it",
+          "score": 33
+        }
+      ],
+      "score": 482,
+      "penalty": 0
+    },
+    "image": "2019-01-15_magikart-community-disboard.png"
+  },
+  {
+    "date": "15 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "mx",
+          "score": 119
+        },
+        {
+          "name": "Hell",
+          "country": "it",
+          "score": 98
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 92
+        },
+        {
+          "name": "Joe",
+          "country": "us",
+          "score": 88
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 75
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 41
+        }
+      ],
+      "score": 513,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Gucci",
+          "country": "us",
+          "score": 128
+        },
+        {
+          "name": "Quan4sho",
+          "country": "us",
+          "score": 92
+        },
+        {
+          "name": "Yoshi",
+          "country": "us",
+          "score": 74
+        },
+        {
+          "name": "Coco",
+          "country": "us",
+          "score": 64
+        },
+        {
+          "name": "Loli",
+          "country": "gb",
+          "score": 64
+        },
+        {
+          "name": "Kirb/Y.Fish",
+          "country": "gb",
+          "score": 49
+        }
+      ],
+      "score": 471,
+      "penalty": 0
+    },
+    "image": "2019-01-15_disboard-horizon.png"
+  },
+  {
+    "date": "16 Jan 2019",
+    "host": {
+      "team": "Inflow",
+      "players": [
+        {
+          "name": "Chefetz",
+          "country": "us",
+          "score": 107
+        },
+        {
+          "name": "B",
+          "country": "gb",
+          "score": 105
+        },
+        {
+          "name": "Mongool2",
+          "country": "jp",
+          "score": 104
+        },
+        {
+          "name": "Turt",
+          "country": "mx",
+          "score": 83
+        },
+        {
+          "name": "P2",
+          "country": "us",
+          "score": 70
+        },
+        {
+          "name": "Jerry",
+          "country": "mx",
+          "score": 65
+        }
+      ],
+      "score": 534,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 100
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 95
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 79
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 63
+        },
+        {
+          "name": "Joy",
+          "country": "us",
+          "score": 59
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 54
+        }
+      ],
+      "score": 450,
+      "penalty": 0
+    },
+    "image": "2019-01-16_inflow-disboard.png"
+  },
+  {
+    "date": "16 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Julian",
+          "country": "co",
+          "score": 124
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 106
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 85
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 72
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 65
+        },
+        {
+          "name": "Kelin",
+          "country": "mx",
+          "score": 55
+        }
+      ],
+      "score": 507,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Team Rocket",
+      "players": [
+        {
+          "name": "Manster",
+          "country": "es",
+          "score": 127
+        },
+        {
+          "name": "Brantios",
+          "country": "es",
+          "score": 82
+        },
+        {
+          "name": "Kenshi",
+          "country": "es",
+          "score": 78
+        },
+        {
+          "name": "Bokeron",
+          "country": "es",
+          "score": 69
+        },
+        {
+          "name": "Sergish",
+          "country": "es",
+          "score": 67
+        },
+        {
+          "name": "Juanra",
+          "country": "es",
+          "score": 54
+        }
+      ],
+      "score": 477,
+      "penalty": 0
+    },
+    "image": "2019-01-16_disboard-team-rocket.png"
+  },
+  {
+    "date": "19 Jan 2019",
+    "host": {
+      "team": "Road Gods",
+      "players": [
+        {
+          "name": "Diego",
+          "country": "es",
+          "score": 75
+        },
+        {
+          "name": "Alex",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "CDR",
+          "country": "es",
+          "score": 57
+        },
+        {
+          "name": "Edu",
+          "country": "es",
+          "score": 47
+        }
+      ],
+      "score": 247,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 61
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 58
+        },
+        {
+          "name": "Ruben",
+          "country": "es",
+          "score": 52
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 50
+        }
+      ],
+      "score": 221,
+      "penalty": 0
+    },
+    "image": "2019-01-19_road-gods-disboard.png"
+  },
+  {
+    "date": "19 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "mx",
+          "score": 137
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 112
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 108
+        },
+        {
+          "name": "Ruben",
+          "country": "mx",
+          "score": 96
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 75
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 67
+        }
+      ],
+      "score": 595,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Kevins 03 Gamers",
+      "players": [
+        {
+          "name": "Vincent",
+          "country": "us",
+          "score": 84
+        },
+        {
+          "name": "Justin",
+          "country": "ca",
+          "score": 77
+        },
+        {
+          "name": "Kevin",
+          "country": "us",
+          "score": 62
+        },
+        {
+          "name": "TheBoys",
+          "country": "us",
+          "score": 61
+        },
+        {
+          "name": "Buggnme",
+          "country": "us",
+          "score": 60
+        },
+        {
+          "name": "Nany",
+          "country": "us",
+          "score": 45
+        }
+      ],
+      "score": 389,
+      "penalty": 0
+    },
+    "image": "2019-01-19_disboard-kevins-03-gamers.png"
+  },
+  {
+    "date": "20 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Julian",
+          "country": "co",
+          "score": 117
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 91
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 79
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 74
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 52
+        }
+      ],
+      "score": 413,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Aesthetic Thunderbolt",
+      "players": [
+        {
+          "name": "Migthy",
+          "country": "us",
+          "score": 76
+        },
+        {
+          "name": "Elcakas",
+          "country": "mx",
+          "score": 63
+        },
+        {
+          "name": "Trenaso",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Xennxo",
+          "country": "us",
+          "score": 57
+        },
+        {
+          "name": "Lale",
+          "country": "co",
+          "score": 27
+        }
+      ],
+      "score": 283,
+      "penalty": 0
+    },
+    "image": "2019-01-20_disboard-aesthetic-thunderbolt.png"
+  },
+  {
+    "date": "21 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 82
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 79
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 78
+        },
+        {
+          "name": "Gokus",
+          "country": "es",
+          "score": 64
+        }
+      ],
+      "score": 382,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Switch Elite Clan",
+      "players": [
+        {
+          "name": "Burger",
+          "country": "de",
+          "score": 80
+        },
+        {
+          "name": "R",
+          "country": "de",
+          "score": 78
+        },
+        {
+          "name": "Marv",
+          "country": "de",
+          "score": 69
+        },
+        {
+          "name": "Sam",
+          "country": "nl",
+          "score": 54
+        },
+        {
+          "name": "Nicole",
+          "country": "de",
+          "score": 33
+        }
+      ],
+      "score": 314,
+      "penalty": 0
+    },
+    "image": "2019-01-21_disboard-switch-elite-clan.png"
+  },
+  {
+    "date": "22 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 127
+        },
+        {
+          "name": "Zombie/Ale",
+          "country": "it",
+          "score": 98
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 96
+        },
+        {
+          "name": "Riichii",
+          "country": "mx",
+          "score": 83
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 71
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 55
+        }
+      ],
+      "score": 530,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Sweatyzard",
+      "players": [
+        {
+          "name": "Bueno",
+          "country": "fr",
+          "score": 98
+        },
+        {
+          "name": "Mel",
+          "country": "fr",
+          "score": 83
+        },
+        {
+          "name": "MasterK",
+          "country": "fr",
+          "score": 83
+        },
+        {
+          "name": "Shulink",
+          "country": "fr",
+          "score": 78
+        },
+        {
+          "name": "Lion",
+          "country": "fr",
+          "score": 66
+        },
+        {
+          "name": "Shiryu",
+          "country": "fr",
+          "score": 46
+        }
+      ],
+      "score": 454,
+      "penalty": 0
+    },
+    "image": "2019-01-22_disboard-sweatyzard.png"
+  },
+  {
+    "date": "22 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha",
+          "country": "hn",
+          "score": 116
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 115
+        },
+        {
+          "name": "Roguee",
+          "country": "mx",
+          "score": 110
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 96
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 73
+        }
+      ],
+      "score": 591,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Black Wolves",
+      "players": [
+        {
+          "name": "Danipro",
+          "country": "es",
+          "score": 97
+        },
+        {
+          "name": "Valt",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Poru",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "r540",
+          "country": "es",
+          "score": 59
+        },
+        {
+          "name": "Ebart",
+          "country": "es",
+          "score": 54
+        },
+        {
+          "name": "Sarko",
+          "country": "es",
+          "score": 43
+        }
+      ],
+      "score": 393,
+      "penalty": 0
+    },
+    "image": "2019-01-22_disboard-black-wolves.png"
+  },
+  {
+    "date": "24 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Roguee",
+          "country": "mx",
+          "score": 100
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 82
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 66
+        },
+        {
+          "name": "Kelin",
+          "country": "hn",
+          "score": 48
+        }
+      ],
+      "score": 377,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Y.Fish",
+          "country": "us",
+          "score": 78
+        },
+        {
+          "name": "Choppy",
+          "country": "us",
+          "score": 76
+        },
+        {
+          "name": "Plat",
+          "country": "us",
+          "score": 70
+        },
+        {
+          "name": "Quan4sho",
+          "country": "us",
+          "score": 59
+        },
+        {
+          "name": "TSM8",
+          "country": "fr",
+          "score": 36
+        }
+      ],
+      "score": 319,
+      "penalty": 0
+    },
+    "image": "2019-01-24_disboard-horizon.png"
+  },
+  {
+    "date": "25 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 125
+        },
+        {
+          "name": "Cris",
+          "country": "mx",
+          "score": 124
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 115
+        },
+        {
+          "name": "Julian",
+          "country": "co",
+          "score": 105
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        }
+      ],
+      "score": 651,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Nintenhype",
+      "players": [
+        {
+          "name": "Japo",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "Eevooli",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Rage22",
+          "country": "es",
+          "score": 59
+        },
+        {
+          "name": "Ever",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Nox",
+          "country": "es",
+          "score": 49
+        },
+        {
+          "name": "Tregui",
+          "country": "es",
+          "score": 41
+        }
+      ],
+      "score": 333,
+      "penalty": 0
+    },
+    "image": "2019-01-25_disboard-nintenhype.png"
+  },
+  {
+    "date": "25 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 125
+        },
+        {
+          "name": "Cris",
+          "country": "mx",
+          "score": 124
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 115
+        },
+        {
+          "name": "Julian",
+          "country": "co",
+          "score": 105
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 97
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        }
+      ],
+      "score": 651,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Nintenhype",
+      "players": [
+        {
+          "name": "Japo",
+          "country": "es",
+          "score": 68
+        },
+        {
+          "name": "Eevooli",
+          "country": "es",
+          "score": 60
+        },
+        {
+          "name": "Rage22",
+          "country": "es",
+          "score": 59
+        },
+        {
+          "name": "Ever",
+          "country": "es",
+          "score": 56
+        },
+        {
+          "name": "Nox",
+          "country": "es",
+          "score": 49
+        },
+        {
+          "name": "Tregui",
+          "country": "es",
+          "score": 41
+        }
+      ],
+      "score": 333,
+      "penalty": 0
+    },
+    "image": "2019-01-25_disboard-nintenhype-2.png"
+  },
+  {
+    "date": "26 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 117
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 81
+        },
+        {
+          "name": "Hell",
+          "country": "mx",
+          "score": 74
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 63
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 60
+        }
+      ],
+      "score": 395,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Italia Team",
+      "players": [
+        {
+          "name": "Dr4gux",
+          "country": "it",
+          "score": 70
+        },
+        {
+          "name": "Reddo",
+          "country": "it",
+          "score": 65
+        },
+        {
+          "name": "R95",
+          "country": "it",
+          "score": 62
+        },
+        {
+          "name": "Bowser",
+          "country": "it",
+          "score": 57
+        },
+        {
+          "name": "Cuky",
+          "country": "it",
+          "score": 47
+        }
+      ],
+      "score": 301,
+      "penalty": 0
+    },
+    "image": "2019-01-26_disboard-italia-team.png"
+  },
+  {
+    "date": "26 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Roguee",
+          "country": "mx",
+          "score": 107
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 102
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 75
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 74
+        },
+        {
+          "name": "Ruben",
+          "country": "es",
+          "score": 57
+        }
+      ],
+      "score": 415,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Splashers",
+      "players": [
+        {
+          "name": "Aketx",
+          "country": "es",
+          "score": 78
+        },
+        {
+          "name": "Vilela",
+          "country": "es",
+          "score": 65
+        },
+        {
+          "name": "Adri",
+          "country": "es",
+          "score": 58
+        },
+        {
+          "name": "Kao",
+          "country": "es",
+          "score": 47
+        },
+        {
+          "name": "Javier",
+          "country": "es",
+          "score": 33
+        }
+      ],
+      "score": 281,
+      "penalty": 0
+    },
+    "image": "2019-01-26_disboard-splashers.png"
+  },
+  {
+    "date": "27 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 81
+        },
+        {
+          "name": "Sergio",
+          "country": "mx",
+          "score": 80
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 52
+        },
+        {
+          "name": "Ruben",
+          "country": "es",
+          "score": 44
+        },
+        {
+          "name": "Puncho",
+          "country": "es",
+          "score": 38
+        }
+      ],
+      "score": 295,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Latin Kart",
+      "players": [
+        {
+          "name": "Therob",
+          "country": "mx",
+          "score": 43
+        },
+        {
+          "name": "David",
+          "country": "mx",
+          "score": 36
+        },
+        {
+          "name": "Kazooie",
+          "country": "mx",
+          "score": 36
+        },
+        {
+          "name": "Kevin",
+          "country": "mx",
+          "score": 34
+        },
+        {
+          "name": "Aizen",
+          "country": "it",
+          "score": 20
+        }
+      ],
+      "score": 169,
+      "penalty": 0
+    },
+    "image": "2019-01-27_disboard-latin-kart.png"
+  },
+  {
+    "date": "27 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 105
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 77
+        },
+        {
+          "name": "Lapis",
+          "country": "mx",
+          "score": 76
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 69
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 50
+        }
+      ],
+      "score": 377,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Gentuza del Mario Kart",
+      "players": [
+        {
+          "name": "Pika01",
+          "country": "es",
+          "score": 73
+        },
+        {
+          "name": "Uni",
+          "country": "es",
+          "score": 72
+        },
+        {
+          "name": "Manza",
+          "country": "es",
+          "score": 71
+        },
+        {
+          "name": "Jak679",
+          "country": "es",
+          "score": 62
+        },
+        {
+          "name": "Ampy",
+          "country": "es",
+          "score": 41
+        }
+      ],
+      "score": 319,
+      "penalty": 0
+    },
+    "image": "2019-01-27_disboard-gentuza-del-mario-kart.png"
+  },
+  {
+    "date": "28 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 104
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 102
+        },
+        {
+          "name": "Miguel",
+          "country": "mx",
+          "score": 99
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 94
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 86
+        },
+        {
+          "name": "Aegis",
+          "country": "hn",
+          "score": 83
+        }
+      ],
+      "score": 568,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Aesthetic Thunderbolt",
+      "players": [
+        {
+          "name": "Cuty",
+          "country": "us",
+          "score": 98
+        },
+        {
+          "name": "Pablo19",
+          "country": "es",
+          "score": 83
+        },
+        {
+          "name": "Light",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "BP",
+          "country": "mx",
+          "score": 63
+        },
+        {
+          "name": "Lale",
+          "country": "co",
+          "score": 57
+        },
+        {
+          "name": "Reddiz",
+          "country": "mx",
+          "score": 34
+        }
+      ],
+      "score": 416,
+      "penalty": 0
+    },
+    "image": "2019-01-28_disboard-aesthetic-thunderbolt.png"
+  },
+  {
+    "date": "28 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Hiskha/Pile",
+          "country": "hn",
+          "score": 97
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 92
+        },
+        {
+          "name": "Emilio",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "MForce",
+          "country": "mx",
+          "score": 80
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 74
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 70
+        }
+      ],
+      "score": 500,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Inka Warriors",
+      "players": [
+        {
+          "name": "Diego",
+          "country": "mx",
+          "score": 98
+        },
+        {
+          "name": "Campeon",
+          "country": "mx",
+          "score": 87
+        },
+        {
+          "name": "Baau",
+          "country": "mx",
+          "score": 84
+        },
+        {
+          "name": "Claw",
+          "country": "us",
+          "score": 82
+        },
+        {
+          "name": "Martin",
+          "country": "mx",
+          "score": 67
+        },
+        {
+          "name": "JarJar",
+          "country": "fr",
+          "score": 66
+        }
+      ],
+      "score": 484,
+      "penalty": 0
+    },
+    "image": "2019-01-28_disboard-inka-warriors.png"
+  },
+  {
+    "date": "31 Jan 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Larry",
+          "country": "mx",
+          "score": 121
+        },
+        {
+          "name": "Lapis",
+          "country": "hn",
+          "score": 100
+        },
+        {
+          "name": "Lisa",
+          "country": "hn",
+          "score": 96
+        },
+        {
+          "name": "Pile",
+          "country": "ar",
+          "score": 79
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 71
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 49
+        }
+      ],
+      "score": 516,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Fenix",
+      "players": [
+        {
+          "name": "Vic",
+          "country": "co",
+          "score": 119
+        },
+        {
+          "name": "Zaychik",
+          "country": "co",
+          "score": 90
+        },
+        {
+          "name": "Alejo",
+          "country": "co",
+          "score": 87
+        },
+        {
+          "name": "Made",
+          "country": "co",
+          "score": 69
+        },
+        {
+          "name": "Tito",
+          "country": "co",
+          "score": 52
+        },
+        {
+          "name": "Camilo",
+          "country": "co",
+          "score": 51
+        }
+      ],
+      "score": 468,
+      "penalty": 0
+    },
+    "image": "2019-01-31_disboard-fenix.png"
+  },
+  {
+    "date": "31 Jan 2019",
+    "host": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 140
+        },
+        {
+          "name": "Gucci",
+          "country": "us",
+          "score": 120
+        },
+        {
+          "name": "Y.Fish",
+          "country": "us",
+          "score": 74
+        },
+        {
+          "name": "LMDS",
+          "country": "fr",
+          "score": 73
+        },
+        {
+          "name": "Ryan",
+          "country": "gb",
+          "score": 69
+        },
+        {
+          "name": "Impa",
+          "country": "gb",
+          "score": 39
+        }
+      ],
+      "score": 515,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Juls",
+          "country": "mx",
+          "score": 131
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 86
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 85
+        },
+        {
+          "name": "MForce",
+          "country": "mx",
+          "score": 81
+        },
+        {
+          "name": "Gi",
+          "country": "mx",
+          "score": 49
+        },
+        {
+          "name": "Cloud",
+          "country": "mx",
+          "score": 37
+        }
+      ],
+      "score": 469,
+      "penalty": 0
+    },
+    "image": "2019-01-31_horizon-disboard.png"
+  },
+  {
+    "date": "1 Feb 2019",
+    "host": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 114
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 75
+        },
+        {
+          "name": "Lapis",
+          "country": "hn",
+          "score": 74
+        },
+        {
+          "name": "MForce",
+          "country": "mx",
+          "score": 62
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 61
+        }
+      ],
+      "score": 386,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Horizon",
+      "players": [
+        {
+          "name": "LMDS",
+          "country": "fr",
+          "score": 75
+        },
+        {
+          "name": "Y.Fish",
+          "country": "us",
+          "score": 65
+        },
+        {
+          "name": "Luca",
+          "country": "de",
+          "score": 64
+        },
+        {
+          "name": "Plat",
+          "country": "us",
+          "score": 54
+        },
+        {
+          "name": "Rhys",
+          "country": "gb",
+          "score": 52
+        }
+      ],
+      "score": 310,
+      "penalty": 0
+    },
+    "image": "2019-02-01_disboard-horizon.png"
+  },
+  {
+    "date": "2 Feb 2019",
+    "host": {
+      "team": "MSV",
+      "players": [
+        {
+          "name": "Twonk",
+          "country": "ca",
+          "score": 123
+        },
+        {
+          "name": "Dragon",
+          "country": "gb",
+          "score": 109
+        },
+        {
+          "name": "Tsuta",
+          "country": "us",
+          "score": 95
+        },
+        {
+          "name": "Leon",
+          "country": "us",
+          "score": 83
+        },
+        {
+          "name": "Aran",
+          "country": "us",
+          "score": 71
+        },
+        {
+          "name": "Joel",
+          "country": "ca",
+          "score": 59
+        }
+      ],
+      "score": 540,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Indiv",
+          "country": "hn",
+          "score": 99
+        },
+        {
+          "name": "Emilio",
+          "country": "it",
+          "score": 89
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 77
+        },
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 66
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 66
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 47
+        }
+      ],
+      "score": 444,
+      "penalty": 0
+    },
+    "image": "2019-02-02_msv-disboard.png"
+  },
+  {
+    "date": "3 Feb 2019",
+    "host": {
+      "team": "DosBoard",
+      "players": [
+        {
+          "name": "Val/Cris",
+          "country": "mx",
+          "score": 92
+        },
+        {
+          "name": "Javier",
+          "country": "mx",
+          "score": 88
+        },
+        {
+          "name": "Dieguu",
+          "country": "es",
+          "score": 79
+        },
+        {
+          "name": "Lapis",
+          "country": "us",
+          "score": 66
+        },
+        {
+          "name": "Celes",
+          "country": "mx",
+          "score": 65
+        }
+      ],
+      "score": 390,
+      "penalty": 0
+    },
+    "guest": {
+      "team": "Disboard",
+      "players": [
+        {
+          "name": "Ale",
+          "country": "hn",
+          "score": 69
+        },
+        {
+          "name": "Zombie",
+          "country": "mx",
+          "score": 65
+        },
+        {
+          "name": "Caizer",
+          "country": "co",
+          "score": 63
+        },
+        {
+          "name": "Ruben",
+          "country": "es",
+          "score": 57
+        },
+        {
+          "name": "MForce",
+          "country": "mx",
+          "score": 52
+        }
+      ],
+      "score": 306,
+      "penalty": 0
+    },
+    "image": "2019-02-03_dosboard-disboard.png"
+  }
+]
