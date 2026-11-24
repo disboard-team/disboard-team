@@ -5,8 +5,12 @@ import WarTable from '../components/WarTable.astro';
 import WarTableMeta from '../components/WarTableMeta.astro';
 import Teams from '../components/Teams.astro';
 import wars from '../data/wars.json';
+import teams from '../data/teams.json';
+import { toWarTableItems } from '../utils/war-display.js';
 
 const totalWars = wars.length;
+const warTableItems = toWarTableItems(wars, teams);
+const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort();
 ---
 
 <Layout
@@ -23,10 +27,9 @@ const totalWars = wars.length;
             <div class="filter-label">Modalidad</div>
             <div class="filter-tab-block" id="modality-filters">
               <span class="btn-tab-filter active" data-modality="all">Cualquiera</span>
-              <span class="btn-tab-filter" data-modality="3v3">3v3</span>
-              <span class="btn-tab-filter" data-modality="4v4">4v4</span>
-              <span class="btn-tab-filter" data-modality="5v5">5v5</span>
-              <span class="btn-tab-filter" data-modality="6v6">6v6</span>
+              {modalities.map((modality) => (
+                <span class="btn-tab-filter" data-modality={modality}>{modality}</span>
+              ))}
             </div>
           </div>
           <!-- Match type filter -->
@@ -42,7 +45,7 @@ const totalWars = wars.length;
         </div>
 
         <WarTableMeta totalCount={totalWars} />
-        <WarTable wars={wars} />
+        <WarTable wars={warTableItems} />
       </div>
 
       <div class="w30 wars-right clearfix">
