@@ -1,0 +1,10 @@
+.tag {
+  @include chip($primary-light, $accent-text);
+  padding: 2px 7px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+
+  &--modality { @include chip($accent-cyan); }
+  &--type { @include chip($primary-light, $accent-text); }
+}

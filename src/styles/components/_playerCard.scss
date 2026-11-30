@@ -1,189 +1,61 @@
 .players-container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: $sp-4;
   width: 100%;
 }
 
-.player-card {
+.member-card {
   display: block;
+  color: $text;
   text-decoration: none;
   cursor: pointer;
-  background: linear-gradient(135deg, rgba(22, 25, 38, 0.88) 0%, rgba(13, 15, 24, 0.94) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 0;
-  padding: 12px;
-  position: relative;
   overflow: hidden;
-  backdrop-filter: blur(8px);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.25s ease,
-              box-shadow 0.25s ease;
-
-  &::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 3px;
-    height: 100%;
-    background: transparent;
-    transition: background 0.25s ease, box-shadow 0.25s ease;
-  }
 
   &:hover {
-    transform: translateY(-4px);
-    border-color: rgba(191, 19, 117, 0.65);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6), 0 0 16px rgba(191, 19, 117, 0.25);
-
-    .player-avatar-wrap img {
-      transform: scale(1.05);
-    }
-  }
-}
-
-.player-card-inner {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-}
-
-.player-avatar-wrap {
-  position: relative;
-  width: 76px;
-  height: 76px;
-  flex-shrink: 0;
-  border-radius: 0;
-  overflow: hidden;
-  background-color: #0b0d14;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s ease;
+    transform: translateY(-3px);
+    border-color: rgba($primary, 0.65);
+    box-shadow: 0 10px 28px $overlay-medium, 0 0 16px rgba($primary, 0.25);
   }
 
-  .player-role-badge {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    font-size: 0.75rem;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    font-weight: 700;
-    text-align: center;
-    padding: 2px 0;
-    color: #fff;
-    background: rgba(15, 23, 42, 0.9);
-
-    &.role-leader {
-      background: linear-gradient(90deg, rgba(191, 19, 117, 0.95), rgba(230, 32, 146, 0.95));
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
-    }
-
-    &.role-imanity {
-      background: linear-gradient(90deg, rgba(14, 165, 233, 0.9), rgba(59, 130, 246, 0.9));
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
-    }
-  }
+  &:focus-visible { outline: 2px solid $accent-cyan; outline-offset: 3px; }
+  &:hover .avatar img { transform: scale(1.05); }
 }
+
+.player-card-inner { display: flex; align-items: center; gap: 14px; width: 100%; }
+.member-card .avatar { transition: border-color 0.2s ease; }
+.member-card .avatar img { transition: transform 0.3s ease; }
 
 .player-description {
-  flex: 1;
-  min-width: 0;
   display: flex;
+  flex: 1;
   flex-direction: column;
   justify-content: center;
   gap: 4px;
-  color: #fff;
+  min-width: 0;
+  color: $text;
 
-  .player-header-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    white-space: nowrap;
-    overflow: hidden;
-
-    .player-flag {
-      flex-shrink: 0;
-      border-radius: 0;
-    }
-
-    .player-name {
-      font-size: 0.9375rem;
-      font-weight: 600;
-      color: #fff;
-      letter-spacing: 0.5px;
-      position: relative;
-    }
-
-    .player-tag {
-      font-size: 0.75rem;
-      font-weight: 300;
-      color: rgba(255, 255, 255, 0.45);
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-  }
-
-  .player-meta-row {
-    .player-in {
-      font-size: 0.75rem;
-      color: rgba(255, 255, 255, 0.6);
-      font-weight: 300;
-
-      i {
-        margin-right: 4px;
-        font-size: 0.75rem;
-      }
-    }
-  }
-
-  .player-fc-row {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 0.75rem;
-    color: rgba(255, 255, 255, 0.75);
-    background: rgba(0, 0, 0, 0.35);
-    padding: 2px 8px;
-    border-radius: 0;
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    width: fit-content;
-
-    i {
-      color: $primary-light;
-      font-size: 0.75rem;
-    }
-
-    .player-fc {
-      font-family: monospace;
-      letter-spacing: 0.5px;
-    }
-  }
+  .player-header-row { display: flex; align-items: center; gap: $sp-2; overflow: hidden; white-space: nowrap; }
+  .player-flag { flex-shrink: 0; }
+  .player-name { position: relative; overflow: hidden; color: $text; font-size: $fs-base; font-weight: 600; letter-spacing: 0.5px; text-overflow: ellipsis; }
+  .player-tag { overflow: hidden; color: $text-muted; font-size: $fs-xs; font-weight: 300; text-overflow: ellipsis; }
+  .player-meta-row .player-in { color: $text-muted; font-size: $fs-xs; font-weight: 300; }
+  .player-meta-row .player-in i { margin-right: 4px; font-size: $fs-xs; }
+  .player-fc-row { display: inline-flex; align-items: center; gap: 6px; width: fit-content; padding: 2px 8px; border: 1px solid $line-faint; background: $overlay-soft; color: $text-2; font-size: $fs-xs; }
+  .player-fc-row i { color: $primary-light; font-size: $fs-xs; }
+  .player-fc { font-family: $font-num; letter-spacing: 0.5px; }
 }
 
-@media only screen and (max-width: 960px) {
-  .players-container {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.players-container.former .member-card:hover { opacity: 1; filter: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .member-card .avatar img { transition: none; }
 }
 
-@media only screen and (max-width: 600px) {
-  .players-container {
-    grid-template-columns: 1fr;
-  }
+@include respond($bp-lg) {
+  .players-container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-.players-container.former .player-card {
-  opacity: 0.72;
-  filter: grayscale(0.35);
-}
-.players-container.former .player-card:hover {
-  opacity: 1;
-  filter: none;
+
+@include respond($bp-sm) {
+  .players-container { grid-template-columns: 1fr; }
 }

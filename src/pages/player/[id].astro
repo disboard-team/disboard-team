@@ -35,7 +35,7 @@ const playerWarTableItems = toWarTableItems(playerWars, teams);
     <article class="player-profile-page">
       <div class="detail flex player-container">
         <!-- Player card info -->
-        <div class="player-profile">
+        <div class="panel panel--profile">
           <img src={getDiscordAvatarUrl(player.discord?.unique_id, player.discord?.avatar)} alt={player.player_name} loading="lazy" />
           <div class="player-description">
             <div>
@@ -59,14 +59,14 @@ const playerWarTableItems = toWarTableItems(playerWars, teams);
               <div class="profile-buttons">
                 {player.mkcentral_player_profile && (
                   <div class="text-btn">
-                    <a href={player.mkcentral_player_profile} target="_blank" rel="noopener noreferrer">
+                    <a class="btn btn--sm" href={player.mkcentral_player_profile} target="_blank" rel="noopener noreferrer">
                       Perfil de MKCentral
                     </a>
                   </div>
                 )}
                 {player.mkc_player_profile && (
                   <div class="text-btn">
-                    <a href={player.mkc_player_profile} target="_blank" rel="noopener noreferrer">
+                    <a class="btn btn--sm" href={player.mkc_player_profile} target="_blank" rel="noopener noreferrer">
                       Perfil de MKC (Legacy)
                     </a>
                   </div>
@@ -84,7 +84,7 @@ const playerWarTableItems = toWarTableItems(playerWars, teams);
 
       <!-- Player wars -->
       <div class="player-profile-war-table">
-        <div class="heading">
+        <div class="section-heading">
           <h3>
             <span>Wars recientes</span>
           </h3>

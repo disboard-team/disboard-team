@@ -10,7 +10,7 @@ const { name, tag, logo, mkc_profile } = Astro.props;
 ---
 
 <div class="team-card-inner">
-  <div class="team-logo-wrap">
+  <div class="avatar avatar--sm">
     <img src={logo} alt={name} loading="lazy" />
   </div>
   <div class="team-description">
@@ -20,7 +20,7 @@ const { name, tag, logo, mkc_profile } = Astro.props;
     </div>
     {mkc_profile && (
       <div class="team-action">
-        <a href={mkc_profile} target="_blank" rel="noopener noreferrer" class="team-mkc-link">
+        <a href={mkc_profile} target="_blank" rel="noopener noreferrer" class="btn btn--sm">
           <span>MKC</span>
           <i class="ri-arrow-right-s-line"></i>
         </a>

@@ -1,0 +1,15 @@
+.panel {
+  @include panel;
+
+  &--interactive { @include panel-hover; }
+  &--compact { padding: $sp-3; }
+  &--muted { opacity: 0.72; filter: grayscale(0.35); }
+}
+
+.panel--empty { border-style: dashed; text-align: center; }
+.war-empty.panel--empty { padding: 30px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .panel--interactive { transition: none; }
+  .panel--interactive:hover { transform: none; }
+}

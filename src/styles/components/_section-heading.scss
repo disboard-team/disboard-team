@@ -1,0 +1,21 @@
+.section-heading {
+  @include section-heading;
+  margin: 0 0 24px;
+  h2, h3 { line-height: 1.5; }
+}
+
+.section-heading__title { display: block; margin: 0; color: $text; font-size: $fs-base; font-weight: 700; }
+.section-heading__caption { display: block; margin: 5px 0 0; color: $text-muted; font-size: $fs-sm; line-height: 1.45; }
+.section-heading .section-heading__title { font-size: $fs-lg; font-weight: 400; }
+
+.panel--stats > .section-heading,
+.player-analytics > .section-heading,
+.team-dashboard > .section-heading { margin-bottom: 18px; }
+
+@include respond($bp-md) {
+  .section-heading { margin-bottom: 20px; }
+  .section-heading h2, .section-heading h3 { font-size: $fs-md; line-height: 1.6; }
+  .section-heading .section-heading__title { font-size: $fs-base; }
+  .section-heading span:not(.sr-only) { padding: 5px 6px; }
+  .section-heading::after { margin-left: 12px; }
+}

@@ -14,10 +14,10 @@ html {
 
 body {
   margin: 0 auto;
-  font-family: $body-font;
-  font-size: $default-font-size;
+  font-family: $font-body;
+  font-size: $fs-base;
   line-height: 1.5;
-  background-color: #151515;
+  background-color: $bg-legacy;
   background: url('/images/bg_2.png');
   background-size: cover;
   background-repeat: no-repeat;
@@ -33,7 +33,7 @@ body {
     bottom: 0;
     height: 100%;
     width: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: $overlay-medium;
     z-index: -1;
   }
 }
@@ -64,6 +64,6 @@ footer .inner .social-navi:after {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: $title-font;
+  font-family: $font-title;
   font-weight: 400;
 }

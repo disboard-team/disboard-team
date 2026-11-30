@@ -1,0 +1,33 @@
+.avatar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border: 1px solid $line-strong;
+  background: $avatar-bg;
+
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  &--sm { width: 42px; height: 42px; }
+  &--sm img { padding: 3px; object-fit: contain; }
+  &--lg { width: 76px; height: 76px; }
+
+  &__badge {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 2px 0;
+    background: $avatar-badge-bg;
+    color: $text;
+    font-size: $fs-xs;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  &__badge--leader { background: linear-gradient(90deg, rgba($primary, 0.95), rgba($primary-light, 0.95)); text-shadow: 0 1px 2px $overlay-strong; }
+  &__badge--imanity { background: $imanity; text-shadow: 0 1px 2px $overlay-strong; }
+}

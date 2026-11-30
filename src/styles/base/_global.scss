@@ -15,7 +15,7 @@ main {
   flex: 1 0 auto;
 }
 
-@media only screen and (min-width: 768px) {
+@include respond($bp-md, true) {
   #wrapper {
     position: relative;
   }
@@ -36,14 +36,14 @@ main {
 
     h2 {
       margin: 0 0 48px 40px;
-      font-size: 1.625rem;
+      font-size: $fs-xl;
       letter-spacing: 4px;
-      color: #fff;
+      color: $text;
       position: relative;
       z-index: 1;
-      font-family: $title-font;
+      font-family: $font-title;
       text-transform: uppercase;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+      text-shadow: 0 2px 10px $overlay-medium;
 
       &:before {
         content: "";
@@ -59,20 +59,20 @@ main {
 
       span {
         margin: 0 0 0 16px;
-        font-size: 0.8125rem;
+        font-size: $fs-sm;
         letter-spacing: 2px;
         -ms-transform: translateY(-50%);
         transform: translateY(-50%);
         display: inline-block;
-        font-family: $japanese-font;
-        color: rgba(255, 255, 255, 0.65);
+        font-family: $font-japanese;
+        color: $text-2;
         font-weight: 400;
       }
     }
   }
 }
 
-@media only screen and (max-width: 767px) {
+@include respond($bp-md) {
   main {
     display: block;
     position: relative;
@@ -86,12 +86,12 @@ main {
 
     h2 {
       margin: 0 0 10% 7%;
-      font-size: 1.25rem;
+      font-size: $fs-lg;
       letter-spacing: 3px;
-      color: #fff;
+      color: $text;
       position: relative;
       display: inline-block;
-      font-family: $title-font;
+      font-family: $font-title;
 
       &:before {
         content: "";
@@ -107,10 +107,10 @@ main {
 
       span {
         margin: 0 0 0 5px;
-        font-size: calc(0.75rem + 0.375rem * ((100vw - 20rem) / 44rem));
+        font-size: $fs-sm;
         letter-spacing: 1px;
         display: inline-block;
-        font-family: $japanese-font;
+        font-family: $font-japanese;
       }
     }
   }
@@ -172,11 +172,11 @@ main {
   display: table;
 }
 
-.about-lead {
-  font-size: 1rem;
+.contents article .detail p.about-lead {
+  font-size: $fs-base;
   line-height: 1.8;
-  color: rgba(255, 255, 255, 0.85);
-  margin-bottom: 25px !important;
+  color: $text-2;
+  margin-bottom: 25px;
   border-left: 3px solid $primary-light;
   padding-left: 14px;
 }
@@ -188,11 +188,8 @@ main {
   margin-bottom: 30px;
 }
 
-.mandamiento-card {
-  background: linear-gradient(135deg, rgba(22, 25, 38, 0.88) 0%, rgba(13, 15, 24, 0.94) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+.rule-card {
   border-left: 3px solid $primary;
-  padding: 16px 20px;
   backdrop-filter: blur(8px);
 
   .mandamiento-header {
@@ -202,43 +199,44 @@ main {
     margin-bottom: 8px;
 
     .mandamiento-jp {
-      font-size: 0.75rem;
+      font-size: $fs-xs;
       font-weight: 700;
       color: $primary-light;
-      background: rgba(191, 19, 117, 0.15);
-      border: 1px solid rgba(191, 19, 117, 0.35);
+      background: rgba($primary, 0.15);
+      border: 1px solid rgba($primary, 0.35);
       padding: 2px 8px;
       border-radius: 0;
-      font-family: $japanese-font;
+      font-family: $font-japanese;
       letter-spacing: 1px;
     }
 
     .mandamiento-title {
-      font-size: 1rem;
+      font-size: $fs-base;
       font-weight: 700;
-      color: #fff;
-      font-family: $title-font;
+      color: $text;
+      font-family: $font-title;
       letter-spacing: 0.5px;
     }
   }
 
-  .mandamiento-text {
-    font-size: 0.875rem;
-    line-height: 1.7;
-    color: rgba(255, 255, 255, 0.82);
-    margin: 0 !important;
-    border: none !important;
-    padding: 0 !important;
-  }
+}
+
+.contents article .detail .mandamiento-text {
+  font-size: $fs-md;
+  line-height: 1.7;
+  color: $text-2;
+  margin: 0;
+  border: none;
+  padding: 0;
 }
 
 .mandamiento-ellipsis {
   text-align: center;
   padding: 10px 0;
-  color: rgba(255, 255, 255, 0.85);
-  font-family: monospace;
+  color: $text-2;
+  font-family: $font-num;
   letter-spacing: 4px;
-  font-size: 1rem;
+  font-size: $fs-base;
   font-weight: 600;
 }
 
@@ -250,7 +248,7 @@ main {
   max-width: 100%;
   height: auto;
   margin: 0 0 16px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid $line;
 }
 
 .tag-grid {
@@ -274,33 +272,33 @@ main {
     min-width: 34px;
     height: 34px;
     padding: 0 10px;
-    background: rgba(0, 0, 0, 0.7);
-    color: #fff;
-    font-size: 1rem;
+    background: $overlay-strong;
+    color: $text;
+    font-size: $fs-base;
     font-weight: 700;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid $line-strong;
     backdrop-filter: blur(4px);
   }
 
   img {
     width: 100%;
     height: auto;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid $line;
     display: block;
   }
 }
 
 .tag-info p {
-  color: #e2e8f0;
-  font-size: 1rem;
+  color: $text-high;
+  font-size: $fs-base;
   line-height: 1.875;
   margin: 0 0 12px;
 }
 
 .tag-info ul {
   margin: 0 0 18px 20px;
-  color: #e2e8f0;
-  font-size: 1rem;
+  color: $text-high;
+  font-size: $fs-base;
   line-height: 1.8;
 
   li {
@@ -309,8 +307,19 @@ main {
 }
 
 .tag-info strong {
-  color: #e62092;
+  color: $primary-light;
 }
+
+.about-role { font-weight: 700; }
+.about-role--god { color: $role-god; }
+.about-role--deus { color: $role-deus; }
+.about-role--lunamana { color: $role-lunamana; }
+.about-role--phantasma { color: $role-phantasma; }
+.about-role--elemental { color: $role-elemental; }
+.about-role--imanity { color: $role-imanity; }
+.about-role--seirens { color: $role-seirens; }
+.about-role--werebeast { color: $role-werebeast; }
+.about-role--disboard { color: $primary-light; }
 
 .sr-only {
   position: absolute;
@@ -344,7 +353,7 @@ main {
   vertical-align: middle;
 }
 
-@media only screen and (max-width: 767px) {
+@include respond($bp-md) {
   .section-icon {
     width: 100%;
     height: 150px;
@@ -352,12 +361,12 @@ main {
 }
 
 .tag-info .history-text {
-  border-left: 3px solid rgba(191, 19, 117, 0.6);
+  border-left: 3px solid rgba($primary, 0.6);
   padding-left: 14px;
   margin-left: 2px;
 }
 
-@media only screen and (max-width: 640px) {
+@include respond($bp-sm) {
   .tag-grid {
     grid-template-columns: 1fr;
   }
@@ -368,14 +377,14 @@ main {
   align-items: center;
   gap: 10px;
   padding: 12px 16px;
-  background: rgba(191, 19, 117, 0.1);
-  border: 1px solid rgba(191, 19, 117, 0.3);
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.8125rem;
+  background: rgba($primary, 0.1);
+  border: 1px solid rgba($primary, 0.3);
+  color: $text-2;
+  font-size: $fs-sm;
 
   i {
     color: $primary-light;
-    font-size: 1.125rem;
+    font-size: $fs-base;
     flex-shrink: 0;
   }
 }
@@ -388,15 +397,15 @@ main {
   .tooltip {
     position: absolute;
     white-space: nowrap;
-    background: rgba(18, 16, 26, 0.96);
-    color: #fff;
-    font-size: 0.75rem;
+    background: $tooltip-bg;
+    color: $text;
+    font-size: $fs-xs;
     font-weight: 400;
     line-height: 1.4;
     padding: 6px 10px;
     border-radius: 0;
-    border: 1px solid rgba(191, 19, 117, 0.6);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba($primary, 0.6);
+    box-shadow: 0 4px 14px $overlay-medium;
     pointer-events: none;
     opacity: 0;
     visibility: hidden;
@@ -413,7 +422,7 @@ main {
       left: 50%;
       transform: translateX(-50%);
       border: 5px solid transparent;
-      border-top-color: rgba(191, 19, 117, 0.8);
+      border-top-color: rgba($primary, 0.8);
     }
   }
 

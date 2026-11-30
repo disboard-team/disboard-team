@@ -21,14 +21,14 @@ const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort()
     <SectionTitle title="WARS" alt="戦争" />
     <article>
       <div class="w70 wars-left clearfix">
-        <div class="detail flex flex-sb war-container">
+        <div class="panel detail flex flex-sb filter-panel">
           <!-- Modality filter -->
           <div class="filter-block">
             <div class="filter-label">Modalidad</div>
             <div class="filter-tab-block" id="modality-filters">
-              <span class="btn-tab-filter active" data-modality="all">Cualquiera</span>
+              <button type="button" class="tab is-active" data-modality="all" aria-pressed="true">Cualquiera</button>
               {modalities.map((modality) => (
-                <span class="btn-tab-filter" data-modality={modality}>{modality}</span>
+                <button type="button" class="tab" data-modality={modality} aria-pressed="false">{modality}</button>
               ))}
             </div>
           </div>
@@ -36,10 +36,10 @@ const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort()
           <div class="filter-block">
             <div class="filter-label">Encuentro</div>
             <div class="filter-tab-block" id="type-filters">
-              <span class="btn-tab-filter active" data-type="all">Cualquiera</span>
-              <span class="btn-tab-filter" data-type="friendly">Friendly</span>
-              <span class="btn-tab-filter" data-type="interno">Interno</span>
-              <span class="btn-tab-filter" data-type="competitivo">Competitivo</span>
+              <button type="button" class="tab is-active" data-type="all" aria-pressed="true">Cualquiera</button>
+              <button type="button" class="tab" data-type="friendly" aria-pressed="false">Friendly</button>
+              <button type="button" class="tab" data-type="interno" aria-pressed="false">Interno</button>
+              <button type="button" class="tab" data-type="competitivo" aria-pressed="false">Competitivo</button>
             </div>
           </div>
         </div>
@@ -60,8 +60,8 @@ const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort()
   let currentModality = 'all';
   let currentType = 'all';
 
-  const modalityButtons = document.querySelectorAll('#modality-filters .btn-tab-filter');
-  const typeButtons = document.querySelectorAll('#type-filters .btn-tab-filter');
+  const modalityButtons = document.querySelectorAll('#modality-filters .tab');
+  const typeButtons = document.querySelectorAll('#type-filters .tab');
   const warElements = document.querySelectorAll<HTMLElement>('.war-table-container .war');
   const visibleCountEl = document.getElementById('visible-count');
 
@@ -89,8 +89,9 @@ const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort()
 
   modalityButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      modalityButtons.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
+      modalityButtons.forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed', 'true');
       currentModality = btn.getAttribute('data-modality') || 'all';
       applyFilters();
     });
@@ -98,8 +99,9 @@ const modalities = [...new Set(warTableItems.map((war) => war.modality))].sort()
 
   typeButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      typeButtons.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
+      typeButtons.forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed', 'true');
       currentType = btn.getAttribute('data-type') || 'all';
       applyFilters();
     });

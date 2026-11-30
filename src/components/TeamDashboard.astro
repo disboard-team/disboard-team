@@ -22,18 +22,18 @@ const metrics = [
 ---
 
 <section class="team-dashboard" aria-labelledby="team-dashboard-title">
-  <div class="heading">
-    <h2 id="team-dashboard-title"><span>Disboard en cifras</span></h2>
+  <div class="section-heading">
+    <h2 class="section-heading__title" id="team-dashboard-title"><span>Disboard en cifras</span></h2>
   </div>
 
   <dl class="team-summary-grid">
     {metrics.map((metric) => (
-      <div class="team-metric-card">
-        <span class="team-metric-icon" aria-hidden="true"><i class={metric.icon}></i></span>
-        <div class="team-metric-copy">
-          <dt>{metric.label}</dt>
-          <dd class:list={{ 'team-metric-highlight': metric.highlight }}>{metric.value}</dd>
-          {metric.detail && <span class="team-metric-detail">{metric.detail}</span>}
+      <div class="panel stat">
+        <span class="stat__icon" aria-hidden="true"><i class={metric.icon}></i></span>
+        <div class="stat__copy">
+          <dt class="stat__label">{metric.label}</dt>
+          <dd class:list={{ 'stat__value': true, 'stat--gold': metric.highlight }}>{metric.value}</dd>
+          {metric.detail && <span class="stat__detail">{metric.detail}</span>}
         </div>
       </div>
     ))}
@@ -44,7 +44,7 @@ const metrics = [
     <div class="team-recent-form" aria-label="Resultado de las últimas cinco wars">
       <span>Últimas wars:</span>
       {stats.recentForm.map((match) => (
-        <span class:list={['form-result', `form-${match.result.toLowerCase()}`]} aria-label={`${match.result === 'V' ? 'Victoria' : match.result === 'D' ? 'Derrota' : 'Empate'} contra ${match.opponent} el ${dateLabel(match.date)}`}>
+        <span class:list={['result', `result--${match.result === 'V' ? 'win' : match.result === 'D' ? 'loss' : 'draw'}`]} aria-label={`${match.result === 'V' ? 'Victoria' : match.result === 'D' ? 'Derrota' : 'Empate'} contra ${match.opponent} el ${dateLabel(match.date)}`}>
           {match.result}
         </span>
       ))}
@@ -53,32 +53,32 @@ const metrics = [
   </div>
 
   <div class="team-dashboard-grid">
-    <figure class="team-dashboard-panel team-trend-panel">
+    <figure class="panel panel--dashboard team-trend-panel">
       <figcaption>
-        <span class="team-panel-title">Puntuación a lo largo del tiempo</span>
-        <span class="team-panel-caption">Media mensual de puntos a favor y en contra</span>
+        <span class="section-heading__title">Puntuación a lo largo del tiempo</span>
+        <span class="section-heading__caption">Media mensual de puntos a favor y en contra</span>
       </figcaption>
       {stats.monthlyTrend.length ? (
         <>
-          <div class="team-chart-legend" aria-hidden="true">
-            <span><i class="team-legend-for"></i>A favor</span>
-            <span><i class="team-legend-against"></i>En contra</span>
+          <div class="legend" aria-hidden="true">
+            <span><i class="legend__a"></i>A favor</span>
+            <span><i class="legend__b"></i>En contra</span>
           </div>
-          <div class="team-monthly-chart" aria-hidden="true">
+          <div class="bar-chart" aria-hidden="true">
             {stats.monthlyTrend.map((month) => (
-              <div class="team-month-column">
-                <span class="team-month-values">{Math.round(month.avgPointsFor)} / {Math.round(month.avgPointsAgainst)}</span>
-                <div class="team-month-bars">
-                  <span class="team-month-bar team-bar-for" style={`height: ${Math.max(2, (month.avgPointsFor / maxPoints) * 100)}%`}></span>
-                  <span class="team-month-bar team-bar-against" style={`height: ${Math.max(2, (month.avgPointsAgainst / maxPoints) * 100)}%`}></span>
+              <div class="bar-chart__col">
+                <span class="bar-chart__values">{Math.round(month.avgPointsFor)} / {Math.round(month.avgPointsAgainst)}</span>
+                <div class="bar-chart__bars">
+                  <span class="bar-chart__bar bar-chart__bar--a" style={`height: ${Math.max(2, (month.avgPointsFor / maxPoints) * 100)}%`}></span>
+                  <span class="bar-chart__bar bar-chart__bar--b" style={`height: ${Math.max(2, (month.avgPointsAgainst / maxPoints) * 100)}%`}></span>
                 </div>
-                <span class="team-month-label">{monthLabel(month.month)}</span>
+                <span class="bar-chart__label">{monthLabel(month.month)}</span>
               </div>
             ))}
           </div>
-          <details class="team-chart-data">
+          <details class="chart-data">
             <summary>Ver evolución mensual en tabla</summary>
-            <div class="team-table-scroll" tabindex="0" role="region" aria-label="Evolución mensual de resultados">
+            <div class="chart-data__scroll" tabindex="0" role="region" aria-label="Evolución mensual de resultados">
               <table>
                 <caption>Resultados mensuales de Disboard</caption>
                 <thead><tr><th scope="col">Mes</th><th scope="col">Wars</th><th scope="col">V-D-E</th><th scope="col">Victorias</th><th scope="col">Media a favor</th><th scope="col">Media en contra</th></tr></thead>
@@ -94,15 +94,15 @@ const metrics = [
       ) : <p class="team-empty-state">No hay resultados para mostrar.</p>}
     </figure>
 
-    <section class="team-dashboard-panel team-rivals-panel" aria-labelledby="team-rivals-title">
-      <h3 class="team-panel-title" id="team-rivals-title">Rivales de Disboard</h3>
-      <p class="team-panel-caption">Los enfrentamientos más repetidos</p>
+    <section class="panel panel--dashboard team-rivals-panel" aria-labelledby="team-rivals-title">
+      <h3 class="section-heading__title" id="team-rivals-title">Rivales de Disboard</h3>
+      <p class="section-heading__caption">Los enfrentamientos más repetidos</p>
       {stats.rivals.length ? (
-        <ol class="team-rival-list">
+        <ol class="rival-list">
           {stats.rivals.slice(0, 6).map((rival) => (
             <li>
-              <div class="team-rival-heading"><strong>{rival.label}</strong><span>{rival.warsPlayed} wars</span></div>
-              <div class="team-rival-record"><span>{rival.wins} V · {rival.losses} D · {rival.draws} E</span><b class:list={{ 'record-positive': rival.wins > rival.losses, 'record-negative': rival.losses > rival.wins }}>{rival.winRate}% victorias</b></div>
+              <div class="rival-list__heading"><strong>{rival.label}</strong><span>{rival.warsPlayed} wars</span></div>
+              <div class="rival-list__meta"><span>{rival.wins} V · {rival.losses} D · {rival.draws} E</span><b class:list={{ 'result--win': rival.wins > rival.losses, 'result--loss': rival.losses > rival.wins }}>{rival.winRate}% victorias</b></div>
             </li>
           ))}
         </ol>
@@ -111,32 +111,32 @@ const metrics = [
   </div>
 
   <div class="team-rankings-grid">
-    <section class="team-dashboard-panel team-ranking-panel" aria-labelledby="most-wins-title">
-      <h3 class="team-panel-title" id="most-wins-title">Rivales a los que más hemos ganado</h3>
-      <p class="team-panel-caption">Ordenados por número de victorias totales</p>
+    <section class="panel panel--dashboard team-ranking-panel" aria-labelledby="most-wins-title">
+      <h3 class="section-heading__title" id="most-wins-title">Rivales a los que más hemos ganado</h3>
+      <p class="section-heading__caption">Ordenados por número de victorias totales</p>
       {stats.mostWonAgainst.length ? (
-        <ol class="team-rival-list">
+        <ol class="rank-list">
           {stats.mostWonAgainst.map((rival, index) => (
             <li>
-              <span class="team-rank-number">{index + 1}</span>
-              <div class="team-rank-copy"><strong>{rival.label}</strong><span>{rival.wins} victorias · {rival.warsPlayed} wars</span></div>
-              <b class="record-positive">{rival.winRate}% V</b>
+              <span class="rank-list__number">{index + 1}</span>
+              <div class="rank-list__copy"><strong>{rival.label}</strong><span>{rival.wins} victorias · {rival.warsPlayed} wars</span></div>
+              <b class="result--win">{rival.winRate}% V</b>
             </li>
           ))}
         </ol>
       ) : <p class="team-empty-state">Todavía no hay victorias registradas.</p>}
     </section>
 
-    <section class="team-dashboard-panel team-ranking-panel" aria-labelledby="most-losses-title">
-      <h3 class="team-panel-title" id="most-losses-title">Rivales que más nos han ganado</h3>
-      <p class="team-panel-caption">Ordenados por número de derrotas totales</p>
+    <section class="panel panel--dashboard team-ranking-panel" aria-labelledby="most-losses-title">
+      <h3 class="section-heading__title" id="most-losses-title">Rivales que más nos han ganado</h3>
+      <p class="section-heading__caption">Ordenados por número de derrotas totales</p>
       {stats.mostLostAgainst.length ? (
-        <ol class="team-rival-list">
+        <ol class="rank-list">
           {stats.mostLostAgainst.map((rival, index) => (
             <li>
-              <span class="team-rank-number">{index + 1}</span>
-              <div class="team-rank-copy"><strong>{rival.label}</strong><span>{rival.losses} derrotas · {rival.warsPlayed} wars</span></div>
-              <b class="record-negative">{rival.lossRate}% D</b>
+              <span class="rank-list__number">{index + 1}</span>
+              <div class="rank-list__copy"><strong>{rival.label}</strong><span>{rival.losses} derrotas · {rival.warsPlayed} wars</span></div>
+              <b class="result--loss">{rival.lossRate}% D</b>
             </li>
           ))}
         </ol>
@@ -145,19 +145,19 @@ const metrics = [
   </div>
 
   <div class="team-rankings-grid team-breakdown-grid">
-    <section class="team-dashboard-panel" aria-labelledby="team-format-title">
-      <h3 class="team-panel-title" id="team-format-title">Por formato</h3>
-      <p class="team-panel-caption">Resultados según el tamaño de los equipos</p>
-      <ul class="team-breakdown-list">
+    <section class="panel panel--dashboard" aria-labelledby="team-format-title">
+      <h3 class="section-heading__title" id="team-format-title">Por formato</h3>
+      <p class="section-heading__caption">Resultados según el tamaño de los equipos</p>
+      <ul class="stat-list">
         {stats.formatBreakdown.map((format) => (
           <li><strong>{format.label}</strong><span>{format.warsPlayed} wars</span><span>{format.wins}-{format.losses}-{format.draws}</span><b>{format.winRate}% victorias</b></li>
         ))}
       </ul>
     </section>
-    <section class="team-dashboard-panel" aria-labelledby="team-side-title">
-      <h3 class="team-panel-title" id="team-side-title">Local o visitante</h3>
-      <p class="team-panel-caption">Balance según el lado de Disboard</p>
-      <ul class="team-breakdown-list">
+    <section class="panel panel--dashboard" aria-labelledby="team-side-title">
+      <h3 class="section-heading__title" id="team-side-title">Local o visitante</h3>
+      <p class="section-heading__caption">Balance según el lado de Disboard</p>
+      <ul class="stat-list">
         {stats.sideBreakdown.map((side) => (
           <li><strong>{side.label}</strong><span>{side.warsPlayed} wars</span><span>{side.wins}-{side.losses}-{side.draws}</span><b>{side.winRate}% victorias</b></li>
         ))}
@@ -166,22 +166,22 @@ const metrics = [
   </div>
 
   <div class="team-rankings-grid team-secondary-grid">
-    <section class="team-dashboard-panel team-ranking-panel" aria-labelledby="team-players-title">
-      <h3 class="team-panel-title" id="team-players-title">Jugadores destacados</h3>
-      <p class="team-panel-caption">Más puntos totales · MVPs registrados</p>
-      <ol class="team-rival-list">
+    <section class="panel panel--dashboard team-ranking-panel" aria-labelledby="team-players-title">
+      <h3 class="section-heading__title" id="team-players-title">Jugadores destacados</h3>
+      <p class="section-heading__caption">Más puntos totales · MVPs registrados</p>
+      <ol class="rank-list">
         {stats.topScorers.map((player, index) => (
           <li>
-            <span class="team-rank-number">{index + 1}</span>
-            <div class="team-rank-copy"><strong>{player.name}</strong><span>{player.warsPlayed} wars · {player.avgScore} puntos de media</span></div>
-            <b class="record-positive">{player.totalScore} pts · {player.mvps} MVP</b>
+            <span class="rank-list__number">{index + 1}</span>
+            <div class="rank-list__copy"><strong>{player.name}</strong><span>{player.warsPlayed} wars · {player.avgScore} puntos de media</span></div>
+            <b class="result--win">{player.totalScore} pts · {player.mvps} MVP</b>
           </li>
         ))}
       </ol>
     </section>
-    <section class="team-dashboard-panel team-record-panel" aria-labelledby="team-records-title">
-      <h3 class="team-panel-title" id="team-records-title">Récords del equipo</h3>
-      <p class="team-panel-caption">Puntuación oficial por enfrentamiento</p>
+    <section class="panel panel--dashboard team-record-panel" aria-labelledby="team-records-title">
+      <h3 class="section-heading__title" id="team-records-title">Récords del equipo</h3>
+      <p class="section-heading__caption">Puntuación oficial por enfrentamiento</p>
       {stats.bestWin && <p><strong>Mayor victoria:</strong> +{stats.bestWin.pointDifference} vs {stats.bestWin.opponent} <span>{dateLabel(stats.bestWin.date)}</span></p>}
       {stats.worstLoss && <p><strong>Mayor derrota:</strong> {stats.worstLoss.pointDifference} vs {stats.worstLoss.opponent} <span>{dateLabel(stats.worstLoss.date)}</span></p>}
       <p><strong>Más apariciones:</strong> {stats.mostAppearances[0]?.name || '—'} <span>{stats.mostAppearances[0]?.warsPlayed || 0} wars</span></p>

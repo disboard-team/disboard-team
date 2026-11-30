@@ -1,4 +1,4 @@
-@media only screen and (min-width: 768px) {
+@include respond($bp-md, true) {
   .contents {
     article {
       width: 100%;
@@ -7,23 +7,23 @@
       position: relative;
       z-index: 1;
 
-      .heading {
+      .section-heading {
         margin: 0 0 24px;
-        font-family: $title-font;
+        font-family: $font-title;
         position: relative;
         display: flex;
         align-items: flex-end;
 
         h3 {
           margin: 0;
-          font-size: $article-title;
-          color: #fff;
+          font-size: $fs-lg;
+          color: $text;
           line-height: 1.5;
           letter-spacing: 2px;
 
           span {
             padding: 5px 15px;
-            background: rgba(191, 19, 117, 0.6);
+            background: rgba($primary, 0.6);
           }
         }
 
@@ -31,8 +31,7 @@
           content: "";
           flex: 1;
           height: 1px;
-          // background: linear-gradient(90deg, rgba(191, 19, 117, 0.6) 0%, rgba(255, 255, 255, 0.12) 50%, transparent 100%);
-          background: rgba(191, 19, 117, 0.6);
+          background: rgba($primary, 0.6);
           margin-left: 18px;
           margin-bottom: -3px;
         }
@@ -42,8 +41,8 @@
         margin-bottom: 40px;
 
         p {
-          font-size: $article-p;
-          color: #e2e8f0;
+          font-size: $fs-base;
+          color: $text-high;
           line-height: 1.875;
           font-weight: 400;
           text-align: justify;
@@ -61,7 +60,7 @@
   }
 }
 
-@media only screen and (max-width: 767px) {
+@include respond($bp-md) {
   .contents {
     article {
       width: 93.75%;
@@ -69,20 +68,20 @@
       position: relative;
       z-index: 1;
 
-      .heading {
+      .section-heading {
         margin: 0 0 20px;
         display: flex;
         align-items: flex-end;
 
         h3 {
           margin: 0;
-          font-size: $article-title-mob;
-          color: #fff;
+          font-size: $fs-base;
+          color: $text;
           line-height: 1.6;
 
           span {
             padding: 5px 6px;
-            background: rgba(191, 19, 117, 0.6);
+            background: rgba($primary, 0.6);
           }
         }
 
@@ -90,8 +89,7 @@
           content: "";
           flex: 1;
           height: 1px;
-          // background: linear-gradient(90deg, rgba(191, 19, 117, 0.5) 0%, transparent 100%);
-          background: rgba(191, 19, 117, 0.6);
+          background: rgba($primary, 0.6);
           margin-left: 12px;
           margin-bottom: -3px;
         }
@@ -101,8 +99,8 @@
         margin-bottom: 40px;
 
         p {
-          font-size: $article-p-mob;
-          color: #e2e8f0;
+          font-size: $fs-md;
+          color: $text-high;
           line-height: 1.875;
           font-weight: 400;
           text-align: justify;

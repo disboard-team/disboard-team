@@ -1,0 +1,38 @@
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 74px;
+  padding: 10px;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba($primary, 0.35);
+    background: rgba($primary, 0.14);
+    color: $primary-light;
+    font-size: $fs-base;
+  }
+
+  &__copy { min-width: 0; }
+  &__label { color: $text-muted; font-size: $fs-xs; line-height: 1.25; }
+  &__value { margin: 3px 0 0; color: $text; font: 700 #{$fs-lg}/1.15 $font-num; overflow-wrap: anywhere; }
+  &__detail { display: block; margin-top: 3px; color: $text-muted; font-size: $fs-xs; line-height: 1.25; }
+  .stat__value.stat--gold { color: $accent-gold; }
+}
+
+.player-metrics .stat { min-height: 74px; }
+.team-summary-grid .stat { min-height: 82px; gap: $sp-3; padding: 13px; }
+
+@include respond($bp-sm) {
+  .player-metrics .stat { min-height: 0; align-items: flex-start; flex-direction: column; gap: 6px; padding: $sp-2; }
+  .team-summary-grid .stat { min-height: 74px; gap: 9px; padding: 10px; }
+}
+
+@include respond($bp-sm) {
+  .team-summary-grid .stat { flex-direction: column; align-items: flex-start; }
+}

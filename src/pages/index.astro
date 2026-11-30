@@ -22,7 +22,7 @@ const teamStats = getTeamStats('disboard', wars);
   <section class="contents">
     <SectionTitle title="DISBOARD TEAM" alt="ディスボード" />
     <article>
-      <div class="heading">
+      <div class="section-heading">
         <h3>
           <img class="section-icon welcome-banner" src="/images/Bienvenido.png" alt="Bienvenido a Disboard" />
           <span class="sr-only">Bienvenido a Disboard</span>
@@ -36,14 +36,14 @@ const teamStats = getTeamStats('disboard', wars);
 
       <TeamDashboard stats={teamStats} />
 
-      <div class="heading">
+      <div class="section-heading">
         <h3>
           <span>Líderes</span>
         </h3>
       </div>
       <div class="detail flex-container players-container">
         {staffMembers.map((player) => (
-          <a class="player-card" href={`/player/${player.player_id}`}>
+          <a class="panel panel--interactive panel--compact member-card" href={`/player/${player.player_id}`}>
             <PlayerCard
               avatarURL={getDiscordAvatarUrl(player.discord?.unique_id, player.discord?.avatar)}
               country={player.country.code}
@@ -58,7 +58,7 @@ const teamStats = getTeamStats('disboard', wars);
       </div>
 
       <div class="w70 wars-left clearfix" style="margin-top: 20px;">
-        <div class="heading">
+        <div class="section-heading">
           <h3>
             <span>Últimos Encuentros</span>
           </h3>
@@ -66,7 +66,7 @@ const teamStats = getTeamStats('disboard', wars);
         <WarTable wars={recentWars} />
         <div class="detail" style="margin-top: 20px;">
           <div class="text-btn">
-            <a href="/wars">Ver todas las Wars</a>
+            <a class="btn btn--sm" href="/wars">Ver todas las Wars</a>
           </div>
         </div>
       </div>

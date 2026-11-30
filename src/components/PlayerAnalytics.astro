@@ -11,37 +11,37 @@ const opponents = stats.opponentBreakdown.slice(0, 5);
 ---
 
 <section class="player-analytics" aria-labelledby="player-analytics-title">
-  <div class="heading">
+  <div class="section-heading">
     <h2 id="player-analytics-title"><span>Evolución y rendimiento</span></h2>
   </div>
 
   <div class="analytics-grid">
-    <figure class="analytics-panel trend-panel">
+    <figure class="panel panel--analytics trend-panel">
       <figcaption>
-        <span class="analytics-title">Rendimiento mensual</span>
-        <span class="analytics-caption">Media de puntos y porcentaje de victorias por mes</span>
+        <span class="section-heading__title">Rendimiento mensual</span>
+        <span class="section-heading__caption">Media de puntos y porcentaje de victorias por mes</span>
       </figcaption>
       {monthly.length ? (
         <>
-          <div class="chart-legend" aria-hidden="true">
-            <span><i class="legend-score"></i>Media de puntos</span>
-            <span><i class="legend-win"></i>% victorias</span>
+          <div class="legend" aria-hidden="true">
+            <span><i class="legend__a"></i>Media de puntos</span>
+            <span><i class="legend__b"></i>% victorias</span>
           </div>
-          <div class="monthly-chart" aria-hidden="true">
+          <div class="bar-chart" aria-hidden="true">
             {monthly.map((entry) => (
-              <div class="month-column">
-                <span class="month-values">{entry.avgScore} · {entry.winRate}%</span>
-                <div class="month-bars">
-                  <span class="month-bar score-bar" style={`height: ${Math.max(2, (entry.avgScore / maxScore) * 100)}%`}></span>
-                  <span class="month-bar win-bar" style={`height: ${Math.max(2, entry.winRate)}%`}></span>
+              <div class="bar-chart__col">
+                <span class="bar-chart__values">{entry.avgScore} · {entry.winRate}%</span>
+                <div class="bar-chart__bars">
+                  <span class="bar-chart__bar bar-chart__bar--a" style={`height: ${Math.max(2, (entry.avgScore / maxScore) * 100)}%`}></span>
+                  <span class="bar-chart__bar bar-chart__bar--b" style={`height: ${Math.max(2, entry.winRate)}%`}></span>
                 </div>
-                <span class="month-name">{monthLabel(entry.month)}</span>
+                <span class="bar-chart__label">{monthLabel(entry.month)}</span>
               </div>
             ))}
           </div>
           <details class="chart-data">
             <summary>Ver datos del gráfico en tabla</summary>
-            <div class="table-scroll" tabindex="0" role="region" aria-label="Datos mensuales en tabla">
+            <div class="chart-data__scroll" tabindex="0" role="region" aria-label="Datos mensuales en tabla">
               <table>
                 <caption>Estadísticas mensuales de {stats.attendance.teamName || 'equipo'}</caption>
                 <thead><tr><th scope="col">Mes</th><th scope="col">Wars del equipo</th><th scope="col">Jugadas</th><th scope="col">Asistencia</th><th scope="col">Media puntos</th><th scope="col">V-D-E</th><th scope="col">Victorias</th></tr></thead>
@@ -65,23 +65,23 @@ const opponents = stats.opponentBreakdown.slice(0, 5);
       ) : <p class="empty-analytics">Todavía no hay datos temporales para mostrar.</p>}
     </figure>
 
-    <section class="analytics-panel opponent-panel" aria-labelledby="opponent-title">
-      <h3 id="opponent-title" class="analytics-title">Rendimiento por rival</h3>
-      <p class="analytics-caption">Rivales con más enfrentamientos registrados</p>
+    <section class="panel panel--analytics opponent-panel" aria-labelledby="opponent-title">
+      <h3 id="opponent-title" class="section-heading__title">Rendimiento por rival</h3>
+      <p class="section-heading__caption">Rivales con más enfrentamientos registrados</p>
       {opponents.length ? (
         <>
-          <ul class="opponent-list">
+          <ul class="rival-list">
             {opponents.map((opponent) => (
-              <li class="opponent-row">
-                <div class="opponent-heading"><strong>{opponent.label}</strong><span>{opponent.warsPlayed} wars</span></div>
-                <div class="opponent-track" aria-hidden="true"><span style={`width: ${opponent.winRate}%`}></span></div>
-                <div class="opponent-meta"><span>{opponent.wins} V · {opponent.losses} D · {opponent.draws} E</span><span>{opponent.winRate}% victorias</span></div>
+              <li class="rival-list__item">
+                <div class="rival-list__heading"><strong>{opponent.label}</strong><span>{opponent.warsPlayed} wars</span></div>
+                <div class="progress" aria-hidden="true"><span style={`width: ${opponent.winRate}%`}></span></div>
+                <div class="rival-list__meta"><span>{opponent.wins} V · {opponent.losses} D · {opponent.draws} E</span><span>{opponent.winRate}% victorias</span></div>
               </li>
             ))}
           </ul>
           <details class="chart-data">
             <summary>Ver datos por rival en tabla</summary>
-            <div class="table-scroll" tabindex="0" role="region" aria-label="Resultados frente a rivales en tabla">
+            <div class="chart-data__scroll" tabindex="0" role="region" aria-label="Resultados frente a rivales en tabla">
               <table>
                 <caption>Resultados frente a cada rival</caption>
                 <thead><tr><th scope="col">Rival</th><th scope="col">Wars</th><th scope="col">Victorias</th><th scope="col">Derrotas</th><th scope="col">Empates</th><th scope="col">Media puntos</th><th scope="col">% victorias</th></tr></thead>
@@ -99,17 +99,17 @@ const opponents = stats.opponentBreakdown.slice(0, 5);
   </div>
 
   <div class="analytics-grid breakdown-grid">
-    <section class="analytics-panel" aria-labelledby="format-title">
-      <h3 id="format-title" class="analytics-title">Por formato</h3>
-      <ul class="compact-breakdown">
+    <section class="panel panel--analytics" aria-labelledby="format-title">
+      <h3 id="format-title" class="section-heading__title">Por formato</h3>
+      <ul class="stat-list">
         {stats.formatBreakdown.map((format) => (
           <li><strong>{format.label}</strong><span>{format.warsPlayed} wars</span><span>{format.wins}-{format.losses}-{format.draws}</span><b>{format.winRate}% V</b></li>
         ))}
       </ul>
     </section>
-    <section class="analytics-panel" aria-labelledby="side-title">
-      <h3 id="side-title" class="analytics-title">Por condición</h3>
-      <ul class="compact-breakdown">
+    <section class="panel panel--analytics" aria-labelledby="side-title">
+      <h3 id="side-title" class="section-heading__title">Por condición</h3>
+      <ul class="stat-list">
         {stats.sideBreakdown.map((side) => (
           <li><strong>{side.label}</strong><span>{side.warsPlayed} wars</span><span>{side.wins}-{side.losses}-{side.draws}</span><b>{side.winRate}% V</b></li>
         ))}

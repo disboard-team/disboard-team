@@ -18,10 +18,10 @@ const avatar = avatarURL || 'https://cdn.discordapp.com/embed/avatars/0.png';
 ---
 
 <div class="player-card-inner">
-  <div class="player-avatar-wrap">
+  <div class="avatar avatar--lg">
     <img src={avatar} alt={name} loading="lazy" />
     {role && (
-      <span class={`player-role-badge role-${role.toLowerCase().replace(/\s+/g, '-')}`}>
+      <span class:list={['avatar__badge', `avatar__badge--${role.toLowerCase().replace(/\s+/g, '-')}`]}>
         {role}
       </span>
     )}

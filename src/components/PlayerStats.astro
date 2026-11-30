@@ -20,18 +20,18 @@ const metrics = [
 ];
 ---
 
-<section class="player-stats" aria-labelledby="player-stats-title">
-  <div class="heading">
-    <h2 id="player-stats-title"><span>Resumen estadístico</span></h2>
+<section class="panel panel--stats" aria-labelledby="player-stats-title">
+  <div class="section-heading">
+    <h2 class="section-heading__title" id="player-stats-title"><span>Resumen estadístico</span></h2>
   </div>
   <dl class="player-metrics">
     {metrics.map((metric) => (
-      <div class="metric-card">
-        <span class="metric-icon" aria-hidden="true"><i class={metric.icon}></i></span>
-        <div class="metric-copy">
-          <dt>{metric.label}</dt>
-          <dd class:list={{ 'metric-highlight': metric.highlight }}>{metric.value}</dd>
-          {metric.detail && <span class="metric-detail">{metric.detail}</span>}
+      <div class="panel stat">
+        <span class="stat__icon" aria-hidden="true"><i class={metric.icon}></i></span>
+        <div class="stat__copy">
+          <dt class="stat__label">{metric.label}</dt>
+          <dd class:list={{ 'stat__value': true, 'stat--gold': metric.highlight }}>{metric.value}</dd>
+          {metric.detail && <span class="stat__detail">{metric.detail}</span>}
         </div>
       </div>
     ))}

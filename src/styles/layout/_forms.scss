@@ -1,8 +1,8 @@
 form {
   max-width: calc(50% - 10px);
   display: block;
-  background-color: $background-color-overlay-content;
-  color: #fff;
+  background-color: $surface-overlay;
+  color: $text;
   padding: 25px;
   margin-bottom: 25px;
   h3 {
@@ -27,31 +27,31 @@ form {
     margin-right: 10px;
     label {
       display: block;
-      font-size: 0.8125rem;
+      font-size: $fs-sm;
       font-weight: 300;
     }
     input {
       width: 100%;
       margin-top: 5px;
       background: transparent;
-      border: 1px solid rgba(255,255,255,.6);
+      border: 1px solid $line-strong;
       height: 30px;
-      color: #fff;
+      color: $text;
       padding-left: 5px;
-      font-size: 0.875rem;
+      font-size: $fs-md;
       &:focus {        
-        outline-color: $bg-color-elements;
+        outline-color: $primary;
       }        
     }
   }
   button {
-    background-color: $bg-color-elements;
+    background-color: $primary;
     border: none;
-    color: #fff;
+    color: $text;
     padding: 8px 12px;
     text-align: center;
     &:hover {
-      background-color: $bg-color-elements-hovered;
+      background-color: $primary-light;
       cursor: pointer;
     }
   }

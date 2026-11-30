@@ -26,7 +26,7 @@ const { wars } = Astro.props;
 
 <div class="war-table-container">
   {wars.length === 0 && (
-    <div class="war-empty">No hay wars registradas.</div>
+    <div class="panel panel--empty war-empty">No hay wars registradas.</div>
   )}
 
   {wars.map((war) => {
@@ -34,21 +34,26 @@ const { wars } = Astro.props;
     const team2 = war.teams[1] || { name: 'Unknown', tag: '?', score: 0 };
 
     const getScoreClass = (tMain: typeof team1, tOpponent: typeof team1) => {
-      if (tMain.score > tOpponent.score) return 'win';
-      if (tMain.score < tOpponent.score) return 'lose';
-      return 'draw';
+      if (tMain.score > tOpponent.score) return 'result--win';
+      if (tMain.score < tOpponent.score) return 'result--loss';
+      return 'result--draw';
+    };
+    const getResultLabel = (tMain: typeof team1, tOpponent: typeof team1) => {
+      if (tMain.score > tOpponent.score) return 'V';
+      if (tMain.score < tOpponent.score) return 'D';
+      return 'E';
     };
 
     return (
-      <div class="war war-card" data-type={war.type} data-modality={war.modality}>
+      <div class="war panel panel--war panel--interactive" data-type={war.type} data-modality={war.modality}>
         <!-- War Header Bar -->
-        <div class="war-card-header">
+        <div class="war-header">
           <div class="war-meta-left">
             <span class="war-date">
               <i class="ri-calendar-line"></i> {war.played_at}
             </span>
-            {war.modality && <span class="war-tag war-tag-modality">{war.modality}</span>}
-            {war.type && <span class="war-tag war-tag-type">{war.type}</span>}
+            {war.modality && <span class="tag tag--modality">{war.modality}</span>}
+            {war.type && <span class="tag tag--type">{war.type}</span>}
           </div>
           <div class="war-meta-right">
             {war.game && (
@@ -59,7 +64,7 @@ const { wars } = Astro.props;
             {war.table_img && (
               <button
                 type="button"
-                class="war-table-btn"
+                class="btn btn--sm btn--war-table"
                 data-image={war.table_img}
                 aria-label="Ver captura de la tabla"
               >
@@ -73,19 +78,20 @@ const { wars } = Astro.props;
         <!-- War Match Row -->
         <div class="war-match-row">
           <!-- Team 1 -->
-          <div class={`war-team team-left ${getScoreClass(team1, team2)}`}>
+          <div class="war-team team-left">
             {team1.logo && <img src={team1.logo} alt={team1.name} class="war-team-logo" loading="lazy" />}
             <div class="war-team-info">
               <span class="war-team-name">{team1.name}</span>
               <span class="war-team-tag">{team1.tag}</span>
             </div>
-            <div class={`war-score ${getScoreClass(team1, team2)}`}>
+            <div class:list={['war-score', 'result', getScoreClass(team1, team2)]} aria-label={`${team1.score} puntos, ${getResultLabel(team1, team2)}`}>
               {team1.score}
               {team1.penality ? (
                 <span class="war-penal">
                   {team1.penality > 0 ? `+${team1.penality}` : team1.penality}
                 </span>
               ) : null}
+              <span class="result__label" aria-hidden="true">{getResultLabel(team1, team2)}</span>
             </div>
           </div>
 
@@ -95,14 +101,15 @@ const { wars } = Astro.props;
           </div>
 
           <!-- Team 2 -->
-          <div class={`war-team team-right ${getScoreClass(team2, team1)}`}>
-            <div class={`war-score ${getScoreClass(team2, team1)}`}>
+          <div class="war-team team-right">
+            <div class:list={['war-score', 'result', getScoreClass(team2, team1)]} aria-label={`${team2.score} puntos, ${getResultLabel(team2, team1)}`}>
               {team2.score}
               {team2.penality ? (
                 <span class="war-penal">
                   {team2.penality > 0 ? `+${team2.penality}` : team2.penality}
                 </span>
               ) : null}
+              <span class="result__label" aria-hidden="true">{getResultLabel(team2, team1)}</span>
             </div>
             <div class="war-team-info">
               <span class="war-team-name">{team2.name}</span>
@@ -115,7 +122,7 @@ const { wars } = Astro.props;
     );
   })}
   <dialog class="war-table-modal" aria-label="Captura de la tabla">
-    <button type="button" class="war-table-modal-close" aria-label="Cerrar">&times;</button>
+    <button type="button" class="btn war-table-modal-close" aria-label="Cerrar">&times;</button>
     <img class="war-table-modal-img" src="" alt="Captura de la tabla" />
   </dialog>
 </div>
@@ -125,7 +132,7 @@ const { wars } = Astro.props;
     const target = event.target as Element | null;
     if (!target) return;
 
-    const openBtn = target.closest<HTMLButtonElement>('.war-table-btn');
+    const openBtn = target.closest<HTMLButtonElement>('.btn--war-table');
     if (openBtn) {
       const container = openBtn.closest('.war-table-container');
       const modal = container?.querySelector<HTMLDialogElement>('.war-table-modal');

@@ -1,0 +1,80 @@
+.chart-data {
+  margin-top: 12px;
+  color: $text-2;
+  font-size: $fs-sm;
+
+  summary {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    min-block-size: 44px;
+    color: $accent-text;
+    cursor: pointer;
+  }
+
+  summary:focus-visible { outline: 2px solid $accent-cyan; outline-offset: 3px; }
+  table { width: 100%; border-collapse: collapse; font-size: $fs-xs; text-align: left; }
+  caption { padding: $sp-2; color: $text; text-align: left; }
+  th, td { padding: 7px 9px; border: 1px solid $line; white-space: nowrap; }
+  th { color: $text; background: rgba($primary, 0.2); }
+
+  &__scroll { max-width: 100%; margin-top: 10px; overflow-x: auto; outline-offset: 3px; }
+  &__scroll:focus-visible { outline: 2px solid $accent-cyan; }
+}
+
+.stat-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: minmax(70px, 1fr) auto auto auto;
+    gap: 12px;
+    align-items: baseline;
+    padding: 10px 0;
+    border-top: 1px solid $line-faint;
+    font-size: $fs-sm;
+  }
+
+  strong { color: $text; }
+  span { color: $text-muted; white-space: nowrap; }
+  b { color: $accent-text; text-align: right; white-space: nowrap; }
+}
+
+.rival-list {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+
+  &__item { margin: 0 0 17px; }
+  &__heading, &__meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  &__heading strong { color: $text; font-size: $fs-sm; }
+  &__heading span, &__meta { color: $text-muted; font-size: $fs-xs; }
+  &__meta b { color: $accent-text; }
+}
+
+.progress { height: 6px; margin: 7px 0 5px; background: $line-strong; }
+.progress span { display: block; height: 100%; background: linear-gradient(90deg, $primary, $primary-light); }
+
+.rank-list {
+  margin: 13px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li { display: flex; align-items: center; gap: 12px; }
+  &__number { display: grid; place-items: center; width: 25px; height: 25px; flex: 0 0 auto; color: $accent-text; background: rgba($primary, 0.16); font: 700 $fs-xs $font-num; }
+  &__copy { display: flex; flex: 1; flex-direction: column; gap: 3px; min-width: 0; }
+  &__copy strong { color: $text; font-size: $fs-xs; }
+  &__copy span { color: $text-muted; font-size: $fs-xs; }
+  li > b { flex: 0 0 auto; font-size: $fs-xs; text-align: right; }
+}
+
+.team-record-panel p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; margin: 14px 0 0; padding-top: 11px; border-top: 1px solid $line-faint; color: $text-2; font-size: $fs-sm; }
+.team-record-panel p span { color: $text-muted; }
+
+@include respond($bp-sm) {
+  .stat-list li { grid-template-columns: minmax(60px, 1fr) auto auto; }
+  .stat-list b { grid-column: 2 / -1; }
+  .rank-list li { gap: $sp-2; }
+}

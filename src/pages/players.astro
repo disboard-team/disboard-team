@@ -20,14 +20,14 @@ const formerMembers = players.filter((p) => isFormer(p));
     <article>
       {currentStaff.length > 0 && (
         <>
-          <div class="heading">
+          <div class="section-heading">
             <h3>
               <span>Staff</span>
             </h3>
           </div>
           <div class="detail players-container">
             {currentStaff.map((player) => (
-              <a class="player-card" href={`/player/${player.player_id}`}>
+              <a class="panel panel--interactive panel--compact member-card" href={`/player/${player.player_id}`}>
                 <PlayerCard
                   avatarURL={getDiscordAvatarUrl(player.discord?.unique_id, player.discord?.avatar)}
                   country={player.country.code}
@@ -46,14 +46,14 @@ const formerMembers = players.filter((p) => isFormer(p));
 
       {currentMembers.length > 0 && (
         <>
-          <div class="heading">
+          <div class="section-heading">
             <h3>
               <span>Miembros</span>
             </h3>
           </div>
           <div class="detail players-container members">
             {currentMembers.map((player) => (
-              <a class="player-card" href={`/player/${player.player_id}`}>
+              <a class="panel panel--interactive panel--compact member-card" href={`/player/${player.player_id}`}>
                 <PlayerCard
                   avatarURL={getDiscordAvatarUrl(player.discord?.unique_id, player.discord?.avatar)}
                   country={player.country.code}
@@ -72,14 +72,14 @@ const formerMembers = players.filter((p) => isFormer(p));
 
       {formerMembers.length > 0 && (
         <>
-          <div class="heading">
+          <div class="section-heading">
             <h3>
               <span>Ex-miembros</span>
             </h3>
           </div>
           <div class="detail players-container former">
             {formerMembers.map((player) => (
-              <a class="player-card" href={`/player/${player.player_id}`}>
+              <a class="panel panel--interactive panel--compact panel--muted member-card" href={`/player/${player.player_id}`}>
                 <PlayerCard
                   avatarURL={getDiscordAvatarUrl(player.discord?.unique_id, player.discord?.avatar)}
                   country={player.country.code}

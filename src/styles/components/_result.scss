@@ -1,0 +1,29 @@
+.result {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid $draw;
+  background: rgba($draw, 0.14);
+  color: $draw;
+
+  &--win { color: $accent-cyan; }
+  &--loss { color: $accent-text; }
+  &--draw { color: $draw; }
+  &--gold { color: $accent-gold; }
+
+  &.result--win { border-color: $accent-cyan; background: rgba($accent-cyan, 0.14); }
+  &.result--loss { border-color: $primary-light; background: rgba($primary-light, 0.14); }
+  &.result--draw { border-color: $draw; background: rgba($draw, 0.14); }
+  &.result--gold { border-color: $accent-gold; background: rgba($accent-gold, 0.14); }
+
+  &__label { font-size: $fs-xs; font-weight: 700; }
+}
+
+.team-recent-form .result { width: 25px; height: 25px; font: 700 $fs-xs $font-num; }
+.war-score.result { min-width: 48px; height: 32px; padding: 0 8px; font: 700 $fs-base $font-num; }
+.war-score .war-penal { position: absolute; bottom: -8px; padding: 1px 4px; background: $penalty; color: $text; font-size: $fs-xs; font-weight: 700; }
+
+@include respond($bp-sm) {
+  .war-score.result { min-width: 40px; height: 28px; font-size: $fs-md; }
+}

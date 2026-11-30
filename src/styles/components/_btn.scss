@@ -1,0 +1,18 @@
+.btn {
+  @include btn-sm;
+  justify-content: center;
+  line-height: 1.4;
+
+  &:focus-visible { outline: 2px solid $accent-cyan; outline-offset: 3px; }
+}
+
+.btn--sm { min-height: 44px; padding-inline: $sp-3; }
+
+.detail .text-btn { margin: 0 auto; display: block; text-align: center; }
+.detail .text-btn .btn { margin: 0 auto; }
+.profile-buttons .text-btn { margin: 0; }
+.profile-buttons .btn { width: auto; min-width: 0; white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+}

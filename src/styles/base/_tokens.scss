@@ -1,0 +1,67 @@
+// Shared visual tokens for the Disboard interface.
+$primary: #bf1375;
+$primary-light: #e62092;
+$primary-glow: rgba($primary, 0.45);
+$accent-cyan: #00d2ff;
+$accent-gold: #ffc107;
+$accent-text: #ff8ac8;
+$draw: #94a3b8;
+$imanity: #1d4ed8;
+$cyan-bright: #54e1ff;
+$cyan-deep: #00a5d2;
+$text-high: #e2e8f0;
+$penalty: #7c3aed;
+$role-god: #ff5c8a;
+$role-deus: #d8b4fe;
+$role-lunamana: #ff7163;
+$role-phantasma: #1abc9c;
+$role-elemental: #2ecc71;
+$role-imanity: #3498db;
+$role-seirens: #f1c40f;
+$role-werebeast: #e67e22;
+
+$bg: #0a0b12;
+$bg-dark: #080a10;
+$bg-legacy: #151515;
+$panel-from: #161926;
+$panel-to: #0d0f18;
+$panel-bg: linear-gradient(135deg, $panel-from, $panel-to);
+$avatar-bg: #0b0d14;
+
+$line-faint: rgba(255, 255, 255, 0.06);
+$line: rgba(255, 255, 255, 0.09);
+$line-strong: rgba(255, 255, 255, 0.16);
+$surface-overlay: rgba($bg, 0.75);
+$text: #fff;
+$text-2: rgba(255, 255, 255, 0.85);
+$text-muted: rgba(255, 255, 255, 0.62);
+$surface-strong: rgba(255, 255, 255, 0.1);
+$overlay-soft: rgba(0, 0, 0, 0.35);
+$overlay-medium: rgba(0, 0, 0, 0.6);
+$overlay-strong: rgba(0, 0, 0, 0.78);
+$avatar-badge-bg: rgba(15, 23, 42, 0.9);
+$tooltip-bg: rgba(18, 16, 26, 0.96);
+$modal-bg: rgba(16, 18, 28, 0.96);
+
+$font-title: 'PT Serif', serif;
+$font-body: 'Raleway Variable', 'Raleway', sans-serif;
+$font-japanese: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', Meiryo, Osaka, 'MS PGothic', sans-serif;
+$font-num: monospace;
+
+$fs-xs: 0.75rem;
+$fs-sm: 0.8125rem;
+$fs-md: 0.875rem;
+$fs-base: 1rem;
+$fs-lg: 1.25rem;
+$fs-xl: 1.75rem;
+
+$sp-1: 4px;
+$sp-2: 8px;
+$sp-3: 12px;
+$sp-4: 16px;
+$sp-5: 24px;
+$sp-6: 32px;
+
+$bp-sm: 640px;
+$bp-md: 768px;
+$bp-lg: 1000px;
